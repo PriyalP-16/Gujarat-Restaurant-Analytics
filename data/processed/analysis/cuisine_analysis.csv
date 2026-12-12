@@ -1,0 +1,3390 @@
+cuisines,restaurant_count
+[],3266
+bakery,3144
+desserts,2356
+coffee,1914
+north-indian,1836
+street-food,1749
+chinese,1333
+['north-indian',1315
+desserts; beverages,1272
+pizza,1147
+south-indian,1136
+gujarati,1111
+north-indian; chinese,1105
+indian,1099
+beverages,966
+tea; coffee,943
+pizza; italian,853
+bakery; desserts,785
+'chinese'],714
+['bakery'],592
+american,583
+['desserts'],577
+'street-food'],531
+biryani,527
+gujarati; street-food,512
+tea,480
+'north-indian'],468
+'chinese',465
+['desserts',452
+['gujarati'],442
+'coffee'],430
+['street-food'],413
+gujarati; north-indian,413
+sandwich,412
+['tea',403
+['north-indian'],394
+['pizza',388
+chinese; north-indian,370
+['gujarati',350
+['chinese',344
+['indian'],343
+'north-indian',339
+['coffee'],335
+'sandwich'],315
+'sandwich',312
+north-indian; gujarati,312
+north-indian; street-food,305
+'beverages'],305
+'pizza'],295
+street-food; north-indian,287
+['street-food',285
+['south-indian'],283
+desserts; bakery,277
+american; pizza,273
+'pizza',256
+north-indian; punjabi,255
+['beverages'],254
+'gujarati'],254
+['sandwich',237
+'desserts'],235
+['beverages',233
+north-indian; chinese; biryani,221
+street-food; gujarati,220
+sandwich; street-food; pizza,219
+['pizza'],218
+['bakery',218
+['south-indian',215
+healthy,213
+['chinese'],207
+['coffee',205
+north-indian; mughlai,204
+'italian'],203
+bar-food,202
+desserts; pizza; sandwich; street-food,201
+tea; beverages; coffee,193
+'south-indian',191
+north-indian; south-indian; chinese,187
+['american',185
+'american'],185
+momos,182
+south-indian; north-indian,179
+sandwich; pizza,178
+'american',168
+biryani; north-indian; mughlai,167
+'street-food',165
+chinese; street-food,162
+north-indian; biryani,155
+'biryani'],154
+street-food; sandwich; pizza,153
+'south-indian'],151
+street-food; sandwich,147
+sandwich; street-food,142
+beverages; desserts,142
+['sandwich'],141
+'beverages',137
+biryani; north-indian,134
+coffee; beverages,134
+beverages; tea,130
+['tea'],125
+rajasthani,123
+desserts; indian,123
+middle-eastern,121
+'rolls'],120
+'indian'],120
+'biryani',118
+rolls,118
+coffee; desserts,115
+north-indian; biryani; chinese,114
+pizza; american,109
+pizza; sandwich,108
+north-indian; chinese; gujarati,108
+maharashtrian; street-food,107
+pizza; american; sandwich,107
+'gujarati',106
+chinese; momos,105
+maharashtrian,104
+sandwich; healthy; rolls,103
+south-indian; street-food,100
+desserts; beverages; coffee,99
+desserts; street-food,98
+momos; chinese,97
+north-indian; chinese; south-indian,93
+bakery; desserts; street-food,92
+beverages; coffee,91
+south-indian; chinese,91
+chinese; north-indian; pizza,83
+italian,83
+['american'],83
+north-indian; chinese; street-food,81
+'mughlai'],80
+sandwich; pizza; street-food,79
+american; sandwich,78
+'punjabi'],77
+'punjabi',75
+north-indian; mughlai; chinese,74
+beverages; bar-food,74
+gujarati; north-indian; chinese,73
+'mughlai',71
+asian,71
+pizza; chinese,70
+north-indian; bar-food; healthy,69
+['biryani',68
+'italian',66
+street-food; north-indian; chinese,65
+bakery; desserts; coffee,65
+pizza; italian; american,65
+'healthy'],64
+'desserts',63
+sandwich; american; pizza,63
+bakery; coffee,62
+north-indian; mughlai; biryani,61
+pizza; sandwich; street-food,61
+['biryani'],59
+'tea',58
+mexican,58
+street-food; sandwich; gujarati,58
+'bar-food'],57
+north-indian; gujarati; chinese,57
+street-food; chinese,57
+north-indian; south-indian,56
+north-indian; chinese; mughlai,56
+american; sandwich; rolls,55
+italian; pizza,55
+american; rolls,55
+coffee; bar-food,55
+american; pizza; sandwich; rolls,55
+chinese; momos; street-food,53
+tea; coffee; beverages,53
+north-indian; chinese; mughlai; biryani,53
+pizza; sandwich; american,52
+'bakery'],50
+south-indian; chinese; street-food,50
+north-indian; punjabi; chinese,50
+north-indian; rajasthani,49
+desserts; bakery; beverages,49
+street-food; gujarati; north-indian,49
+coffee; beverages; desserts,48
+chinese; asian,48
+coffee; pizza,48
+'momos'],48
+coffee; sandwich; beverages,48
+north-indian; chinese; biryani; mughlai,48
+beverages; desserts; coffee,46
+north-indian; chinese; continental,46
+['healthy'],46
+sandwich; street-food; north-indian; pizza,46
+north-indian; indian,46
+american; pizza; sandwich; italian,46
+rolls; sandwich; middle-eastern; north-indian,45
+south-indian; north-indian; chinese,45
+italian; mexican,45
+sandwich; pizza; gujarati; street-food,44
+coffee; chinese,44
+'coffee',44
+rolls; sandwich,43
+north-indian; italian; biryani; mughlai,42
+coffee; tea; beverages,42
+north-indian; mughlai; biryani; chinese,40
+chinese; north-indian; biryani,40
+american; bakery; rolls; desserts,40
+tea; coffee; beverages; bar-food,40
+coffee; desserts; beverages,40
+['bar-food'],39
+desserts; street-food; north-indian,38
+coffee; sandwich; american; pizza,38
+north-indian; chinese; pizza,38
+american; pizza; sandwich,37
+'tea'],37
+continental,37
+'rolls',37
+'continental'],37
+'healthy',37
+chinese; asian; momos,36
+desserts; coffee,35
+sandwich; pizza; american,34
+north-indian; continental,33
+street-food; south-indian,33
+north-indian; street-food; chinese,33
+coffee; tea; sandwich,32
+north-indian; mughlai; healthy,32
+pizza; italian; sandwich,32
+south-indian; chinese; north-indian,31
+seafood,31
+street-food; maharashtrian,31
+north-indian; chinese; sandwich,31
+['rajasthani'],30
+south-indian; kerala,30
+coffee; pizza; sandwich,30
+gujarati; thali,30
+desserts; street-food; gujarati; indian,30
+beverages; healthy,29
+american; rolls; sandwich,29
+'indian',29
+north-indian; chinese; italian,28
+street-food; chinese; sandwich,28
+desserts; coffee; beverages,28
+gujarati; indian,28
+north-indian; gujarati; rajasthani,27
+gujarati; north-indian; street-food,27
+pizza; american; sandwich; rolls,27
+'continental',27
+'maharashtrian'],27
+north-indian; indian; chinese,27
+american; street-food,27
+['italian',27
+rajasthani; north-indian,27
+beverages; street-food,27
+chinese; north-indian; street-food,27
+pizza; street-food,27
+bakery; street-food,26
+street-food; sandwich; pizza; american,26
+bakery; desserts; indian,26
+coffee; south-indian,26
+beverages; desserts; healthy,26
+north-indian; biryani; rolls,26
+north-indian; mughlai; chinese; biryani,25
+middle-eastern; rolls,25
+chinese; south-indian; street-food,25
+chinese; street-food; north-indian; sandwich,25
+coffee; sandwich,25
+thali,25
+['momos',25
+['indian',24
+sandwich; street-food; chinese; north-indian,24
+street-food; pizza; sandwich,24
+north-indian; mughlai; chinese; seafood,24
+chinese; north-indian; mughlai,24
+street-food; north-indian; gujarati,24
+american; sandwich; pizza,23
+coffee; beverages; tea,23
+pizza; chinese; north-indian,23
+gujarati; north-indian; chinese; street-food,23
+coffee; american,23
+sandwich; rolls,23
+beverages; sandwich,23
+north-indian; gujarati; indian,23
+coffee; italian,22
+'momos',22
+street-food; rolls,22
+['rolls',22
+biryani; mughlai; north-indian,22
+north-indian; punjabi; gujarati,22
+'rajasthani'],22
+'asian'],22
+pizza; bakery,22
+sandwich; rolls; healthy,21
+coffee; indian,21
+sandwich; pizza; coffee; street-food,21
+street-food; sandwich; coffee; pizza,21
+coffee; beverages; sandwich,21
+chinese; south-indian; north-indian,21
+gujarati; north-indian; biryani,21
+north-indian; chinese; indian,20
+north-indian; biryani; mughlai,20
+tea; street-food,20
+american; north-indian; mughlai; biryani,20
+healthy; sandwich,20
+sandwich; south-indian; pizza; rolls,20
+chinese; north-indian; south-indian,20
+north-indian; mughlai; biryani; seafood,20
+'seafood'],20
+beverages; tea; coffee,20
+north-indian; south-indian; street-food,19
+american; sandwich; street-food,19
+north-indian; pizza,19
+north-indian; chinese; rolls,19
+'maharashtrian',19
+chinese; south-indian,19
+coffee; tea,19
+sandwich; american,19
+'mexican'],19
+south-indian; street-food; chinese,19
+desserts; north-indian,19
+beverages; sandwich; street-food,18
+pizza; healthy,18
+desserts; pizza; sandwich,18
+['momos'],18
+'mexican',18
+healthy; sandwich; rolls,18
+indian; continental,18
+sandwich; rolls; pizza,18
+indian; north-indian,18
+chinese; north-indian; coffee,18
+['maharashtrian'],18
+north-indian; biryani; street-food,18
+north-indian; sandwich; street-food,18
+['maharashtrian',18
+tea; beverages; street-food,18
+bengali,18
+coffee; north-indian; chinese,18
+sandwich; rolls; street-food; american,18
+street-food; south-indian; chinese,18
+north-indian; american; rolls; biryani,17
+momos; street-food,17
+['middle-eastern'],17
+'middle-eastern'],17
+bakery; desserts; beverages,17
+momos; rolls,17
+chinese; coffee,17
+coffee; sandwich; pizza,17
+coffee; north-indian,17
+south-indian; chinese; street-food; sandwich,17
+south-indian; north-indian; street-food,17
+north-indian; chinese; mughlai; seafood,17
+north-indian; pizza; sandwich,17
+north-indian; sandwich,17
+north-indian; mughlai; seafood,17
+street-food; desserts,16
+['healthy',16
+rolls; healthy; sandwich,16
+street-food; chinese; north-indian,16
+japanese,16
+gujarati; sandwich; street-food,16
+pizza; sandwich; chinese,15
+south-indian; pizza; sandwich,15
+north-indian; chinese; street-food; sandwich,15
+'asian',15
+south-indian; sandwich,15
+'thali'],15
+chinese; pizza,15
+chinese; sandwich,15
+street-food; sandwich; american,15
+north-indian; south-indian; biryani; chinese,15
+north-indian; south-indian; chinese; street-food,15
+'bakery',15
+rolls; north-indian,14
+coffee; pizza; american; sandwich,14
+coffee; beverages; pizza,14
+['middle-eastern',14
+healthy; north-indian,14
+north-indian; chinese; south-indian; street-food,14
+north-indian; gujarati; street-food,14
+north-indian; desserts,14
+north-indian; momos,14
+chinese; gujarati,14
+north-indian; biryani; mughlai; chinese,14
+north-indian; chinese; pizza; sandwich,14
+sandwich; american; street-food,14
+street-food; tea; american; sandwich,14
+continental; north-indian,14
+desserts; healthy,14
+pizza; american; street-food,14
+['seafood'],14
+chinese; biryani,13
+north-indian; rajasthani; chinese,13
+north-indian; italian; mexican,13
+rolls; street-food,13
+pizza; sandwich; chinese; south-indian,13
+coffee; pizza; italian,13
+bakery; sandwich,13
+gujarati; north-indian; rajasthani,13
+street-food; chinese; south-indian,13
+mughlai; north-indian,13
+momos; chinese; rolls,13
+indian; chinese,13
+south-indian; north-indian; chinese; street-food,12
+chinese; north-indian; sandwich,12
+beverages; pizza; sandwich,12
+tea; coffee; pizza,12
+north-indian; biryani; healthy; gujarati,12
+north-indian; chinese; healthy,12
+north-indian; mughlai; street-food,12
+street-food; pizza,12
+street-food; momos,12
+north-indian; south-indian; biryani,12
+south-indian; chinese; street-food; north-indian,12
+street-food; american,12
+bakery; desserts; coffee; beverages,12
+gujarati; rajasthani,12
+gujarati; indian; north-indian,12
+italian; street-food,12
+maharashtrian; north-indian,12
+bakery; beverages,12
+bakery; bar-food,12
+north-indian; south-indian; chinese; biryani,12
+beverages; south-indian,12
+desserts; bakery; coffee,12
+bakery; north-indian; chinese,12
+rolls; american,12
+coffee; tea; pizza,12
+chinese; pizza; sandwich,12
+tea; beverages; sandwich; street-food,12
+tea; beverages,11
+tea; beverages; sandwich,11
+['mexican',11
+'rajasthani',11
+street-food; chinese; north-indian; sandwich,11
+sandwich; pizza; street-food; american,11
+beverages; desserts; pizza,11
+south-indian; gujarati,11
+['rajasthani',11
+sandwich; american; pizza; street-food,11
+north-indian; italian,11
+north-indian; mughlai; seafood; chinese,11
+north-indian; pizza; rolls; bakery,11
+north-indian; rolls,11
+sandwich; north-indian; chinese; street-food,11
+pizza; italian; chinese,11
+biryani; north-indian; mughlai; chinese,11
+north-indian; gujarati; biryani,11
+desserts; street-food; gujarati,11
+desserts; bar-food,11
+desserts; gujarati; street-food,11
+coffee; street-food,11
+coffee; street-food; pizza; sandwich,11
+coffee; pizza; north-indian; sandwich,11
+chinese; street-food; north-indian,11
+coffee; american; italian; pizza,11
+chinese; north-indian; sandwich; street-food,11
+mughlai,11
+north-indian; biryani; chinese; mughlai,11
+gujarati; chinese,11
+north-indian; asian,11
+chinese; north-indian; continental,11
+beverages; coffee; desserts,11
+chinese; italian,11
+north-indian; chinese; italian; mexican,11
+american; north-indian,10
+street-food; italian,10
+south-indian; indian,10
+sandwich; rolls; street-food,10
+['rolls'],10
+north-indian; mughlai; middle-eastern,10
+american; sandwich; rolls; desserts,10
+beverages; north-indian; chinese,10
+coffee; beverages; desserts; sandwich,10
+coffee; desserts; beverages; tea,10
+tea; sandwich; street-food,10
+chinese; street-food; sandwich,10
+pizza; american; italian; sandwich,10
+street-food; north-indian; south-indian,10
+['italian'],10
+healthy; beverages,10
+north-indian; chinese; gujarati; biryani,10
+biryani; north-indian; chinese,10
+north-indian; chinese; continental; italian,10
+mexican; italian,10
+indian; healthy,10
+healthy; sandwich; north-indian,10
+north-indian; biryani; chinese; street-food,10
+north-indian; continental; chinese,10
+chinese; north-indian; gujarati; sandwich,10
+pizza; sandwich; american; coffee,9
+street-food; north-indian; american,9
+american; pizza; street-food,9
+beverages; sandwich; pizza,9
+north-indian; punjabi; rajasthani,9
+sandwich; chinese,9
+coffee; tea; bakery; italian,9
+bakery; indian,9
+desserts; beverages; bar-food,9
+coffee; beverages; italian,9
+coffee; beverages; street-food,9
+bakery; tea,9
+coffee; bakery,9
+desserts; tea,9
+north-indian; gujarati; rajasthani; chinese,9
+maharashtrian; north-indian; chinese,9
+gujarati; healthy,9
+gujarati; south-indian,9
+north-indian; chinese; mexican,9
+north-indian; chinese; continental; pizza,9
+north-indian; chinese; mexican; italian,9
+north-indian; seafood,9
+sandwich; pizza; rolls,9
+street-food; pizza; american,9
+american; middle-eastern,9
+pizza; italian; rolls,8
+sandwich; pizza; desserts; beverages,8
+rolls; sandwich; street-food; mexican,8
+mexican; street-food,8
+north-indian; chinese; biryani; pizza,8
+chinese; american,8
+coffee; continental; italian,8
+coffee; italian; mexican,8
+coffee; tea; beverages; sandwich,8
+desserts; gujarati,8
+bakery; street-food; coffee,8
+desserts; street-food; indian,8
+bakery; pizza; sandwich,8
+pizza; coffee; american; sandwich,8
+sandwich; pizza; american; rolls,8
+pizza; sandwich; american; italian,8
+'bar-food',8
+beverages; north-indian,8
+beverages; desserts; south-indian,8
+['asian'],8
+['continental',8
+north-indian; street-food; gujarati,8
+north-indian; pizza; chinese,8
+north-indian; punjabi; gujarati; chinese,8
+north-indian; street-food; sandwich,8
+north-indian; mughlai; seafood; biryani,8
+north-indian; south-indian; punjabi; chinese,8
+pizza; sandwich; street-food; american,8
+north-indian; maharashtrian,8
+coffee; beverages; north-indian,8
+chinese; rolls,8
+beverages; american; sandwich,8
+chinese; sandwich; pizza,8
+north-indian; chinese; sandwich; street-food,8
+north-indian; chinese; seafood,8
+north-indian; chinese; american; healthy,8
+north-indian; chinese; american; pizza,8
+gujarati; north-indian; biryani; chinese,8
+biryani; chinese; north-indian,8
+desserts; middle-eastern,7
+desserts; south-indian,7
+tea; gujarati,7
+chinese; momos; asian,7
+coffee; asian,7
+coffee; beverages; chinese,7
+north-indian; biryani; chinese; continental,7
+north-indian; chinese; pizza; biryani,7
+north-indian; coffee; chinese; mexican,7
+biryani; mughlai; north-indian; south-indian,7
+north-indian; chinese; coffee; continental,7
+north-indian; chinese; momos,7
+north-indian; chinese; biryani; street-food,7
+north-indian; chinese; pizza; street-food,7
+rolls; american; momos,7
+pizza; rolls,7
+desserts; pizza; italian,7
+desserts; sandwich,7
+coffee; healthy,7
+bakery; pizza,7
+continental; italian,7
+gujarati; street-food; north-indian,7
+south-indian; biryani; hyderabadi,7
+['mughlai'],7
+street-food; healthy,7
+south-indian; street-food; north-indian,7
+sandwich; rolls; american,7
+pizza; sandwich; american; rolls,7
+south-indian; beverages,7
+south-indian; north-indian; biryani,7
+street-food; south-indian; sandwich,7
+tea; street-food; coffee; sandwich,7
+south-indian; pizza,7
+south-indian; biryani,7
+street-food; sandwich; rolls,7
+street-food; sandwich; north-indian,7
+['mexican'],7
+tea; coffee; bar-food,7
+north-indian; sandwich; pizza,7
+north-indian; street-food; biryani,7
+pizza; american; sandwich; chinese,7
+north-indian; south-indian; pizza,7
+north-indian; sandwich; chinese,7
+north-indian; south-indian; chinese; sandwich,7
+rolls; momos,7
+beverages; pizza; american,7
+biryani; chinese,7
+pizza; american; rolls,7
+pizza; sandwich; italian,7
+american; pizza; sandwich; chinese,7
+pizza; italian; north-indian,7
+north-indian; indian; chinese; coffee,7
+north-indian; italian; continental; mexican,7
+north-indian; healthy,7
+italian; chinese,7
+momos; asian,7
+north-indian; american,7
+momos; american; pizza,7
+healthy; street-food,7
+indian; rajasthani,7
+pizza; sandwich; rolls,6
+pizza; american; sandwich; street-food,6
+north-indian; middle-eastern,6
+north-indian; maharashtrian; indian,6
+north-indian; sandwich; chinese; pizza,6
+north-indian; south-indian; gujarati,6
+pizza; american; momos,6
+beverages; north-indian; street-food,6
+south-indian; coffee,6
+sandwich; rolls; chinese,6
+['continental'],6
+south-indian; north-indian; street-food; biryani,6
+south-indian; sandwich; pizza,6
+street-food; pizza; maharashtrian,6
+street-food; north-indian; sandwich,6
+['asian',6
+beverages; desserts; coffee; bar-food,6
+tea; bar-food,6
+rolls; sandwich; street-food,6
+sandwich; american; rolls,6
+sandwich; pizza; chinese,6
+sandwich; pizza; north-indian,6
+beverages; italian,6
+south-indian; sandwich; street-food,6
+north-indian; chinese; pizza; italian,6
+north-indian; chinese; mexican; continental,6
+gujarati; chinese; north-indian,6
+gujarati; north-indian; south-indian,6
+gujarati; rajasthani; north-indian,6
+italian; continental,6
+north-indian; biryani; chinese; pizza,6
+momos; chinese; street-food,6
+mexican; desserts; healthy; bakery,6
+italian; north-indian,6
+north-indian; bengali,6
+north-indian; chinese; sandwich; pizza,6
+north-indian; chinese; south-indian; pizza,6
+north-indian; chinese; rolls; street-food,6
+north-indian; chinese; south-indian; biryani,6
+north-indian; coffee; chinese,6
+biryani; chinese; mughlai,6
+bakery; desserts; sandwich,6
+coffee; italian; continental,6
+coffee; gujarati,6
+coffee; pizza; american,6
+coffee; momos,6
+continental; chinese,6
+coffee; sandwich; rolls,6
+desserts; italian,6
+chinese; continental; north-indian,6
+chinese; street-food; south-indian,6
+chinese; north-indian; mughlai; seafood,6
+beverages; american,6
+chinese; north-indian; mughlai; biryani,6
+chinese; north-indian; gujarati,6
+chinese; north-indian; american,6
+thai,6
+'bengali'],6
+north-indian; south-indian; gujarati; chinese,5
+tea; street-food; sandwich,5
+'kerala'],5
+italian; american; sandwich,5
+street-food; sandwich; south-indian,5
+street-food; sandwich; chinese,5
+'middle-eastern',5
+bakery; american; sandwich,5
+north-indian; punjabi; chinese; italian; continental,5
+north-indian; punjabi; chinese; continental,5
+north-indian; pizza; street-food,5
+north-indian; south-indian; chinese; pizza,5
+north-indian; south-indian; punjabi,5
+north-indian; south-indian; american,5
+asian; american,5
+coffee; sandwich; american,5
+coffee; pizza; sandwich; north-indian,5
+coffee; tea; beverages; pizza,5
+indian; gujarati,5
+street-food; pizza; sandwich; north-indian,5
+'seafood',5
+korean,5
+japanese; korean; chinese; asian,5
+north-indian; mughlai; biryani; rolls,5
+north-indian; street-food; south-indian; chinese,5
+chinese; american; pizza,5
+american; street-food; bakery,5
+pizza; american; sandwich; italian,5
+pizza; american; italian,5
+beverages; tea; desserts,5
+chinese; biryani; north-indian,5
+north-indian; mughlai; asian; continental,5
+north-indian; momos; street-food,5
+coffee; pizza; beverages; american,5
+bakery; american; desserts; sandwich,5
+pizza; sandwich; coffee,5
+north-indian; italian; chinese,5
+pizza; north-indian; chinese,5
+coffee; desserts; sandwich,5
+north-indian; gujarati; sandwich,5
+north-indian; gujarati; chinese; biryani,5
+asian; chinese; momos,5
+american; pizza; sandwich; street-food,5
+chinese; asian; thai,5
+punjabi,5
+coffee; beverages; continental,5
+desserts; continental,5
+coffee; beverages; tea; desserts,5
+rolls; pizza,5
+mexican; healthy,5
+street-food; maharashtrian; gujarati,5
+street-food; north-indian; chinese; south-indian,5
+japanese; asian; chinese,5
+north-indian; chinese; rolls; mughlai,5
+beverages; chinese,5
+north-indian; coffee,5
+coffee; beverages; sandwich; pizza,5
+american; north-indian; chinese,5
+sandwich; north-indian,5
+sandwich; desserts,5
+coffee; chinese; north-indian,5
+beverages; pizza,5
+sandwich; maharashtrian; street-food; north-indian,5
+north-indian; chinese; italian; pizza,5
+coffee; beverages; american,5
+north-indian; chinese; continental; healthy,5
+street-food; chinese; rolls; healthy,5
+street-food; gujarati; maharashtrian; sandwich,5
+north-indian; chinese; coffee,5
+chinese; thai; asian,5
+chinese; thai,5
+chinese; street-food; pizza,5
+south-indian; bar-food,5
+north-indian; chinese; bar-food,5
+gujarati; biryani,5
+chinese; south-indian; pizza,5
+north-indian; chinese; american,5
+south-indian; chettinad,5
+south-indian; chinese; north-indian; street-food,5
+north-indian; chinese; biryani; italian,5
+south-indian; hyderabadi,5
+north-indian; chinese; american; sandwich,5
+gujarati; north-indian; south-indian; chinese,5
+gujarati; sandwich; pizza,5
+chinese; continental,5
+gujarati; sandwich,5
+street-food; american; sandwich,5
+chinese; north-indian; south-indian; rolls,5
+tea; coffee; american; beverages,5
+bakery; chinese,5
+north-indian; sandwich; rolls; street-food,5
+coffee; sandwich; pizza; american,5
+north-indian; rolls; street-food,5
+north-indian; south-indian; chinese; continental,4
+tea; north-indian; coffee,4
+biryani; street-food,4
+italian; healthy,4
+tea; coffee; beverages; sandwich,4
+chinese; middle-eastern,4
+north-indian; mughlai; chinese; american,4
+indian; pizza,4
+street-food; american; pizza,4
+south-indian; street-food; gujarati,4
+south-indian; street-food; north-indian; chinese,4
+south-indian; street-food; sandwich,4
+chinese; pizza; american,4
+north-indian; street-food; chinese; rolls,4
+north-indian; south-indian; punjabi; gujarati; chinese,4
+coffee; rolls,4
+asian; chinese,4
+biryani; chinese; north-indian; mughlai,4
+coffee; north-indian; sandwich,4
+beverages; street-food; sandwich,4
+american; chinese,4
+american; chinese; rolls; pizza,4
+american; continental,4
+biryani; rolls,4
+gujarati; north-indian; chinese; biryani,4
+asian; chinese; japanese,4
+north-indian; mughlai; chinese; street-food,4
+maharashtrian; south-indian,4
+beverages; sandwich; american,4
+north-indian; mughlai; chinese; rolls,4
+north-indian; pizza; italian,4
+north-indian; street-food; south-indian,4
+coffee; pizza; north-indian,4
+pizza; north-indian; american,4
+coffee; north-indian; italian,4
+pizza; chinese; coffee; north-indian,4
+pizza; chinese; italian,4
+coffee; mexican; italian,4
+north-indian; biryani; chinese; asian,4
+north-indian; biryani; chinese; momos,4
+bengali; rolls; chinese,4
+chinese; north-indian; south-indian; biryani,4
+north-indian; biryani; chinese; south-indian,4
+north-indian; american; sandwich,4
+north-indian; bar-food,4
+north-indian; bar-food; chinese,4
+street-food; north-indian; biryani,4
+healthy; mexican,4
+coffee; continental,4
+coffee; continental; pizza,4
+pizza; continental; italian,4
+pizza; italian; american; sandwich,4
+pizza; sandwich; american; street-food,4
+bakery; italian,4
+north-indian; chinese; continental; asian,4
+north-indian; chinese; continental; biryani,4
+south-indian; chinese; pizza; sandwich,4
+south-indian; north-indian; biryani; chinese,4
+south-indian; north-indian; chinese; biryani,4
+north-indian; chinese; asian; biryani,4
+gujarati; north-indian; indian,4
+north-indian; gujarati; chinese; south-indian,4
+north-indian; continental; italian; chinese,4
+coffee; italian; beverages; desserts,4
+desserts; bengali,4
+north-indian; indian; gujarati,4
+rajasthani; gujarati,4
+american; italian; pizza,4
+american; mexican,4
+chinese; sandwich; street-food,4
+chinese; street-food; sandwich; north-indian,4
+north-indian; chinese; desserts; beverages,4
+chinese; south-indian; north-indian; pizza,4
+chinese; south-indian; sandwich,4
+sandwich; tea; beverages,4
+coffee; chinese; pizza,4
+north-indian; healthy; chinese; continental,4
+north-indian; continental; asian,4
+desserts; chinese,4
+coffee; beverages; tea; sandwich,4
+rolls; american; sandwich,4
+pizza; rolls; sandwich,4
+bakery; healthy,4
+rolls; sandwich; pizza,4
+american; momos,4
+south-indian; american,4
+chinese; street-food; gujarati; south-indian,4
+north-indian; chinese; goan; seafood,4
+north-indian; chinese; gujarati; south-indian,4
+sandwich; south-indian,4
+sandwich; street-food; american,4
+chinese; thai; seafood; momos,4
+gujarati; north-indian; chinese; indian,4
+gujarati; north-indian; chinese; pizza,4
+rolls; chinese,4
+north-indian; coffee; chinese; desserts,4
+north-indian; chinese; south-indian; gujarati,4
+north-indian; chinese; street-food; mexican,4
+desserts; indian; bakery,4
+north-indian; gujarati; south-indian,4
+chinese; gujarati; north-indian,4
+north-indian; chinese; street-food; biryani,4
+north-indian; chinese; rolls; momos,4
+north-indian; chinese; italian; continental,4
+mughlai; north-indian; chinese,4
+north-indian; american; chinese,4
+street-food; chinese; south-indian; pizza,4
+['seafood',4
+middle-eastern; healthy; rolls; sandwich,4
+middle-eastern; north-indian,4
+seafood; north-indian,4
+desserts; rolls,4
+street-food; momos; north-indian; sandwich,4
+street-food; north-indian; chinese; biryani,4
+street-food; north-indian; mughlai,4
+bakery; coffee; desserts,4
+mexican; north-indian; italian,4
+chinese; north-indian; italian,4
+sandwich; pizza; tea; coffee,4
+chinese; asian; japanese,4
+asian; north-indian,4
+chinese; street-food; momos,4
+north-indian; chinese; middle-eastern; momos,4
+sandwich; american; pizza; rolls,4
+sandwich; chinese; south-indian; street-food,4
+sandwich; chinese; street-food,4
+north-indian; chinese; rajasthani,4
+sandwich; pizza; italian,4
+sandwich; pizza; american; street-food,4
+american; healthy; sandwich,4
+coffee; beverages; healthy,4
+coffee; biryani,4
+american; sandwich; pizza; rolls,4
+american; sandwich; rolls; pizza,4
+north-indian; rajasthani; street-food,4
+tea; beverages; street-food; coffee,4
+tea; pizza; sandwich,4
+north-indian; south-indian; chinese; desserts,4
+north-indian; mughlai; street-food; biryani,4
+beverages; coffee; bar-food,4
+street-food; sandwich; chinese; south-indian,4
+chinese; north-indian; bar-food,4
+tea; beverages; american,4
+north-indian; sandwich; american; pizza,3
+coffee; tea; continental,3
+chinese; north-indian; biryani; mughlai,3
+street-food; south-indian; north-indian,3
+chinese; north-indian; american; momos,3
+chinese; mughlai; north-indian,3
+north-indian; pizza; american,3
+north-indian; south-indian; chinese; rolls,3
+north-indian; south-indian; biryani; healthy,3
+north-indian; south-indian; healthy,3
+tea; beverages; coffee; sandwich,3
+tea; beverages; coffee; pizza,3
+tea; sandwich; pizza,3
+tea; sandwich,3
+tea; street-food; beverages,3
+bakery; beverages; desserts,3
+north-indian; rolls; momos,3
+beverages; street-food; north-indian,3
+north-indian; seafood; chinese; mughlai,3
+american; seafood,3
+tea; gujarati; sandwich,3
+sandwich; street-food; north-indian,3
+gujarati; street-food; pizza,3
+american; momos; rolls; pizza,3
+coffee; beverages; desserts; italian,3
+american; italian,3
+american; north-indian; street-food,3
+sandwich; mexican,3
+sandwich; north-indian; healthy,3
+coffee; asian; italian,3
+chinese; american; sandwich,3
+desserts; north-indian; street-food,3
+asian; japanese; continental,3
+asian; japanese; chinese,3
+north-indian; chinese; south-indian; sandwich,3
+north-indian; continental; chinese; italian,3
+north-indian; chinese; street-food; pizza,3
+desserts; indian; street-food,3
+sandwich; american; chinese,3
+sandwich; healthy,3
+north-indian; chinese; pizza; mexican,3
+biryani; north-indian; chinese; mughlai,3
+north-indian; chinese; thai,3
+north-indian; chinese; italian; biryani,3
+north-indian; chinese; italian; street-food,3
+north-indian; chinese; mughlai; continental,3
+chinese; street-food; north-indian; continental,3
+bakery; desserts; pizza,3
+biryani; south-indian; hyderabadi,3
+north-indian; chinese; italian; sandwich,3
+north-indian; chinese; mexican; street-food,3
+north-indian; chinese; mexican; pizza,3
+asian; mexican,3
+chinese; asian; momos; north-indian,3
+sandwich; rolls; chinese; american,3
+bengali; north-indian,3
+sandwich; italian,3
+middle-eastern; american,3
+middle-eastern; healthy,3
+mexican; continental,3
+chinese; north-indian; continental; italian,3
+chinese; italian; pizza,3
+chinese; north-indian; coffee; momos,3
+desserts; sandwich; pizza,3
+seafood; north-indian; mughlai,3
+street-food; indian; north-indian,3
+street-food; chinese; south-indian; north-indian,3
+street-food; chinese; pizza,3
+chinese; north-indian; pizza; sandwich,3
+mughlai; north-indian; chinese; south-indian,3
+momos; chinese; asian,3
+chinese; north-indian; rolls,3
+pizza; street-food; sandwich,3
+sandwich; gujarati; street-food; chinese,3
+north-indian; continental; asian; chinese,3
+north-indian; chinese; seafood; biryani,3
+desserts; coffee; sandwich; beverages,3
+rolls; pizza; street-food,3
+rolls; chinese; north-indian,3
+desserts; tea; coffee,3
+chinese; street-food; north-indian; south-indian,3
+sandwich; rolls; pizza; momos,3
+sandwich; rolls; momos,3
+gujarati; north-indian; bengali,3
+chinese; street-food; gujarati,3
+north-indian; chinese; street-food; south-indian,3
+coffee; desserts; continental,3
+coffee; continental; sandwich,3
+american; pizza; rolls,3
+coffee; beverages; continental; italian,3
+north-indian; continental; chinese; asian,3
+north-indian; continental; italian,3
+gujarati; pizza; sandwich,3
+gujarati; south-indian; chinese,3
+north-indian; biryani; sandwich,3
+north-indian; biryani; pizza; sandwich,3
+gujarati; chinese; north-indian; street-food,3
+south-indian; gujarati; street-food,3
+south-indian; chinese; north-indian; sandwich,3
+south-indian; maharashtrian,3
+pizza; south-indian,3
+north-indian; italian; continental,3
+north-indian; healthy; street-food,3
+desserts; bakery; street-food,3
+continental; street-food,3
+coffee; italian; american,3
+coffee; korean,3
+north-indian; italian; chinese; mexican,3
+beverages; chinese; sandwich,3
+north-indian; gujarati; chinese; street-food,3
+north-indian; biryani; asian,3
+north-indian; biryani; gujarati,3
+north-indian; biryani; continental; chinese,3
+north-indian; chinese; asian; italian,3
+north-indian; chinese; asian,3
+south-indian; healthy; north-indian,3
+south-indian; north-indian; chinese; pizza,3
+south-indian; hyderabadi; north-indian,3
+chinese; pizza; street-food,3
+bakery; north-indian,3
+coffee; desserts; italian,3
+pizza; continental,3
+pizza; coffee; american; street-food,3
+pizza; chinese; street-food,3
+pizza; italian; sandwich; rolls,3
+pizza; sandwich; mexican,3
+pizza; sandwich; italian; rolls,3
+desserts; bakery; bar-food,3
+north-indian; mexican,3
+north-indian; italian; mexican; chinese,3
+north-indian; italian; mexican; asian,3
+maharashtrian; street-food; sandwich,3
+maharashtrian; seafood; north-indian,3
+maharashtrian; chinese; american; rolls,3
+maharashtrian; biryani; north-indian; seafood,3
+maharashtrian; biryani,3
+healthy; coffee; pizza; italian,3
+middle-eastern; american; pizza,3
+chinese; north-indian; bakery,3
+street-food; mughlai,3
+street-food; pizza; american; sandwich,3
+street-food; north-indian; south-indian; sandwich,3
+street-food; north-indian; south-indian; chinese,3
+american; biryani; mughlai; north-indian,3
+chinese; pizza; asian,3
+north-indian; asian; italian; chinese,3
+north-indian; american; street-food,3
+gujarati; south-indian; street-food,3
+street-food; biryani; chinese,3
+street-food; biryani,3
+street-food; bakery; sandwich,3
+pizza; north-indian,3
+pizza; italian; street-food,3
+coffee; middle-eastern,3
+north-indian; mughlai; american,3
+north-indian; maharashtrian; chinese; mughlai,3
+bakery; pizza; american; sandwich,3
+continental; north-indian; chinese,3
+coffee; north-indian; pizza; continental,3
+coffee; north-indian; mughlai; biryani,3
+coffee; italian; pizza,3
+coffee; north-indian; chinese; pizza,3
+continental; north-indian; asian,3
+healthy; north-indian; sandwich,3
+coffee; north-indian; punjabi,3
+pizza; american; chinese; north-indian,3
+coffee; tea; pizza; sandwich,3
+north-indian; mughlai; chinese; middle-eastern,3
+north-indian; mexican; italian,3
+desserts; american,3
+north-indian; mughlai; chinese; asian,3
+american; rolls; north-indian,3
+north-indian; street-food; momos,3
+pizza; american; italian; asian,3
+beverages; rolls,3
+chinese; momos; rolls,3
+['korean',3
+street-food; rajasthani,3
+street-food; pizza; sandwich; american,3
+street-food; sandwich; maharashtrian; rolls,3
+'thai',3
+beverages; indian,3
+japanese; korean,3
+tea; beverages; pizza,3
+north-indian; pizza; sandwich; italian,3
+continental; mexican; desserts,3
+beverages; desserts; italian,3
+beverages; desserts; continental,3
+gujarati; north-indian; chinese; sandwich,3
+gujarati; pizza; american,3
+chinese; pizza; north-indian; american,3
+south-indian; sandwich; beverages,3
+south-indian; north-indian; pizza; sandwich,3
+chinese; sandwich; rolls,3
+biryani; north-indian; street-food,3
+north-indian; biryani; healthy,3
+chinese; italian; mexican,3
+biryani; chinese; north-indian; south-indian,3
+north-indian; mughlai; seafood; street-food,3
+asian; chinese; gujarati; north-indian,3
+american; street-food; pizza,3
+north-indian; street-food; desserts,3
+north-indian; street-food; coffee; tea,3
+north-indian; street-food; chinese; south-indian,3
+continental; chinese; north-indian,3
+coffee; tea; beverages; north-indian,3
+coffee; sandwich; beverages; american,3
+biryani; chinese; street-food,3
+chinese; north-indian; street-food; south-indian,3
+street-food; gujarati; maharashtrian,3
+gujarati; north-indian; south-indian; street-food,3
+momos; american; sandwich; rolls,3
+tea; north-indian; street-food,3
+beverages; coffee; tea,3
+healthy; sandwich; rolls; american; continental,3
+beverages; desserts; mexican,3
+maharashtrian; asian; chinese; street-food,3
+coffee; south-indian; street-food,3
+north-indian; rolls; chinese,3
+coffee; sandwich; italian,3
+tea; coffee; pizza; beverages,3
+'japanese'],3
+italian; mexican; continental; middle-eastern,3
+italian; mexican; chinese,3
+tea; pizza; coffee,3
+north-indian; pizza; american; sandwich,3
+street-food; seafood,3
+north-indian; sandwich; rolls,3
+north-indian; sandwich; pizza; american,3
+tea; coffee; sandwich; gujarati,2
+tea; indian,2
+tea; gujarati; street-food,2
+italian; asian,2
+indian; chinese; continental,2
+italian; chinese; north-indian,2
+chinese; north-indian; biryani; street-food,2
+chinese; mexican; italian,2
+street-food; sandwich; italian,2
+street-food; south-indian; coffee; desserts,2
+chinese; north-indian; asian,2
+chinese; north-indian; american; italian,2
+chinese; momos; sandwich,2
+italian; sandwich; american,2
+italian; sandwich,2
+italian; rolls,2
+italian; pizza; momos,2
+italian; pizza; mexican,2
+italian; pizza; american,2
+italian; north-indian; chinese,2
+italian; mexican; pizza,2
+healthy; sandwich; pizza,2
+north-indian; sandwich; italian,2
+north-indian; seafood; chinese,2
+coffee; tea; beverages; desserts,2
+coffee; tea; beverages; bar-food,2
+american; sandwich; rolls; momos,2
+american; sandwich; pizza; italian,2
+american; sandwich; pizza; desserts,2
+north-indian; seafood; biryani,2
+north-indian; south-indian; italian; chinese,2
+north-indian; south-indian; sandwich; street-food,2
+north-indian; south-indian; sandwich; pizza,2
+north-indian; punjabi; gujarati; thali,2
+coffee; tea; gujarati,2
+coffee; tea; continental; italian,2
+coffee; sandwich; north-indian,2
+continental; asian; north-indian; italian,2
+coffee; tea; sandwich; pizza,2
+north-indian; south-indian; chinese; mughlai,2
+north-indian; south-indian; chinese; italian,2
+north-indian; south-indian; chinese; gujarati,2
+north-indian; south-indian; biryani; street-food,2
+north-indian; seafood; mughlai; street-food,2
+north-indian; seafood; mughlai,2
+north-indian; south-indian; rolls; sandwich,2
+coffee; sandwich; chinese,2
+coffee; street-food; chinese,2
+beverages; bakery; desserts,2
+north-indian; punjabi; pizza,2
+north-indian; rajasthani; gujarati; chinese,2
+north-indian; rajasthani; gujarati,2
+beverages; street-food; italian,2
+continental; indian; italian; north-indian,2
+continental; chinese; north-indian; rajasthani,2
+north-indian; street-food; indian,2
+north-indian; street-food; chinese; pizza,2
+north-indian; south-indian; mughlai; biryani,2
+coffee; sandwich; street-food,2
+coffee; sandwich; rolls; italian,2
+beverages; tea; coffee; desserts,2
+beverages; tea; coffee; bar-food,2
+beverages; tea; bar-food,2
+north-indian; pizza; momos,2
+north-indian; punjabi; gujarati; rajasthani; chinese,2
+north-indian; punjabi; gujarati; rajasthani,2
+north-indian; punjabi; chinese; street-food,2
+north-indian; pizza; sandwich; street-food,2
+coffee; tea; street-food,2
+coffee; tea; sandwich; street-food,2
+north-indian; street-food; biryani; american,2
+coffee; north-indian; pizza; sandwich,2
+coffee; pizza; mexican,2
+coffee; pizza; chinese,2
+coffee; north-indian; italian; mexican,2
+north-indian; street-food; pizza,2
+coffee; pizza; asian,2
+american; sandwich; north-indian,2
+american; sandwich; momos,2
+continental; italian; mexican; asian,2
+chinese; american; north-indian,2
+north-indian; pizza; biryani,2
+north-indian; mughlai; continental; chinese,2
+north-indian; mughlai; pizza; sandwich,2
+continental; coffee,2
+continental; chinese; seafood; italian,2
+american; sandwich; healthy,2
+american; rolls; pizza,2
+pizza; american; sandwich; coffee,2
+biryani; asian,2
+biryani; american,2
+coffee; momos; pizza; american; sandwich,2
+coffee; mexican; pizza,2
+chinese; coffee; american; north-indian,2
+chinese; biryani; street-food,2
+continental; italian; chinese,2
+continental; italian; american; chinese,2
+continental; asian; north-indian; mexican,2
+north-indian; mughlai; biryani; street-food,2
+north-indian; mughlai; biryani; punjabi,2
+asian; chinese; korean,2
+north-indian; pizza; sandwich; rolls,2
+coffee; mexican; italian; pizza,2
+coffee; north-indian; pizza,2
+pizza; chinese; north-indian; mughlai,2
+pizza; chinese; beverages; coffee,2
+pizza; healthy; italian,2
+pizza; american; street-food; sandwich,2
+pizza; sandwich; american; middle-eastern,2
+continental; north-indian; biryani,2
+continental; mexican; north-indian,2
+north-indian; middle-eastern; continental; gujarati,2
+north-indian; middle-eastern; chinese,2
+north-indian; middle-eastern; american,2
+north-indian; mughlai; chinese; mexican,2
+north-indian; mexican; italian; asian,2
+north-indian; mughlai; middle-eastern; biryani,2
+north-indian; mughlai; maharashtrian; chinese,2
+coffee; north-indian; chinese; italian; mexican,2
+coffee; north-indian; chinese; beverages,2
+coffee; italian; chinese,2
+pizza; italian; middle-eastern,2
+pizza; italian; healthy,2
+pizza; chinese; sandwich; coffee,2
+pizza; chinese; sandwich,2
+pizza; sandwich; italian; north-indian,2
+continental; north-indian; pizza,2
+continental; north-indian; italian; mexican,2
+north-indian; mughlai; asian; thai,2
+north-indian; maharashtrian; chinese,2
+north-indian; mexican; italian; thai,2
+north-indian; mexican; italian; continental,2
+north-indian; momos; chinese,2
+continental; north-indian; healthy; italian,2
+pizza; rolls; sandwich; american,2
+pizza; rolls; american,2
+pizza; sandwich; north-indian,2
+coffee; chinese; sandwich,2
+north-indian; italian; chinese; pizza,2
+north-indian; maharashtrian; indian; chinese,2
+north-indian; italian; asian; chinese,2
+north-indian; italian; sandwich,2
+desserts; bakery; coffee; bar-food,2
+continental; sandwich; pizza; american,2
+continental; north-indian; pizza; chinese,2
+coffee; italian; beverages; pizza,2
+coffee; italian; street-food,2
+coffee; italian; sandwich,2
+pizza; momos; american,2
+coffee; desserts; pizza,2
+rajasthani; north-indian; biryani,2
+rajasthani; indian,2
+rajasthani; healthy,2
+pizza; sandwich; rolls; american,2
+pizza; street-food; italian,2
+chinese; continental; north-indian; italian,2
+chinese; continental; italian; sandwich,2
+north-indian; gujarati; bar-food,2
+north-indian; gujarati; maharashtrian,2
+beverages; chinese; street-food,2
+beverages; chinese; north-indian,2
+coffee; desserts; healthy,2
+coffee; italian; healthy,2
+pizza; sandwich; south-indian,2
+american; rolls; chinese,2
+american; pizza; momos,2
+rolls; momos; chinese,2
+pizza; sandwich; street-food; north-indian,2
+coffee; beverages; desserts; continental,2
+desserts; beverages; coffee; bar-food,2
+north-indian; desserts; street-food; south-indian,2
+north-indian; continental; sandwich,2
+north-indian; continental; japanese; asian,2
+north-indian; coffee; pizza; mughlai,2
+north-indian; coffee; pizza; italian,2
+north-indian; continental; italian; asian,2
+north-indian; continental; chinese; seafood,2
+north-indian; continental; chinese; mexican,2
+desserts; bakery; beverages; coffee,2
+desserts; asian,2
+coffee; chinese; north-indian; south-indian,2
+rajasthani; street-food,2
+sandwich; gujarati,2
+chinese; gujarati; street-food,2
+sandwich; italian; pizza,2
+coffee; beverages; bar-food,2
+desserts; north-indian; punjabi,2
+desserts; north-indian; pizza; italian,2
+north-indian; continental; biryani; chinese,2
+north-indian; continental; asian; goan,2
+north-indian; chinese; seafood; mughlai,2
+north-indian; coffee; asian; momos,2
+north-indian; gujarati; chinese; sandwich,2
+north-indian; continental; chinese; healthy,2
+rolls; sandwich; italian,2
+rolls; sandwich; american,2
+rolls; north-indian; mughlai,2
+rolls; north-indian; chinese,2
+coffee; beverages; pizza; sandwich,2
+coffee; beverages; pizza; italian,2
+coffee; beverages; momos,2
+coffee; beverages; mexican,2
+beverages; pizza; italian; american,2
+beverages; north-indian; sandwich,2
+north-indian; chinese; sandwich; gujarati,2
+desserts; north-indian; chinese,2
+desserts; sandwich; healthy,2
+desserts; italian; pizza,2
+north-indian; chinese; south-indian; momos,2
+sandwich; chinese; pizza,2
+sandwich; maharashtrian; street-food,2
+sandwich; italian; street-food,2
+sandwich; american; pizza; italian,2
+sandwich; american; italian,2
+north-indian; chinese; mughlai; indian,2
+north-indian; chinese; mughlai; american,2
+beverages; chinese; desserts,2
+desserts; street-food; chinese,2
+desserts; street-food; bengali,2
+desserts; street-food; bakery,2
+north-indian; chinese; pizza; mughlai,2
+north-indian; chinese; pizza; coffee,2
+north-indian; chinese; pizza; american,2
+north-indian; chinese; mughlai; south-indian,2
+north-indian; chinese; sandwich; italian,2
+north-indian; chinese; momos; biryani,2
+north-indian; chinese; middle-eastern; biryani,2
+asian; japanese; north-indian; chinese,2
+biryani; seafood; north-indian; mughlai,2
+north-indian; chinese; thai; mexican,2
+coffee; bakery; desserts; italian,2
+american; italian; chinese,2
+sandwich; pizza; american; italian,2
+american; pizza; chinese,2
+american; north-indian; sandwich,2
+sandwich; pizza; momos,2
+sandwich; pizza; mexican,2
+beverages; italian; pizza,2
+american; pizza; italian; rolls,2
+coffee; asian; chinese,2
+coffee; beverages; american; pizza,2
+chinese; asian; desserts; beverages,2
+desserts; south-indian; north-indian,2
+desserts; pizza,2
+north-indian; chinese; mughlai; rajasthani,2
+north-indian; chinese; mughlai; momos,2
+chinese; thai; north-indian; sandwich,2
+bar-food; beverages,2
+coffee; bakery; sandwich; japanese,2
+sandwich; rolls; north-indian,2
+bakery; goan,2
+bakery; desserts; pizza; sandwich,2
+bakery; desserts; north-indian,2
+bakery; desserts; mexican,2
+biryani; south-indian,2
+chinese; asian; pizza,2
+coffee; bar-food; north-indian,2
+bengali; north-indian; chinese,2
+bengali; north-indian; biryani; rolls,2
+chinese; thai; street-food,2
+sandwich; rolls; american; pizza,2
+sandwich; street-food; pizza; american,2
+gujarati; maharashtrian,2
+coffee; american; sandwich,2
+coffee; american; pizza,2
+south-indian; asian,2
+south-indian; biryani; seafood; kerala,2
+seafood; bengali,2
+sandwich; street-food; rolls,2
+desserts; south-indian; chinese,2
+desserts; sandwich; street-food,2
+north-indian; chinese; healthy; asian,2
+asian; japanese,2
+north-indian; chinese; continental; thai,2
+north-indian; chinese; continental; street-food,2
+north-indian; chinese; italian; healthy,2
+north-indian; chinese; biryani; south-indian,2
+gujarati; american,2
+gujarati; chinese; south-indian; north-indian,2
+gujarati; chinese; north-indian; biryani,2
+chinese; south-indian; gujarati,2
+south-indian; chinese; biryani; north-indian,2
+south-indian; continental; pizza,2
+south-indian; chinese; pizza,2
+south-indian; chinese; north-indian; beverages,2
+chinese; sandwich; coffee; south-indian,2
+chinese; rolls; sandwich,2
+gujarati; chinese; biryani,2
+north-indian; chinese; biryani; sandwich,2
+north-indian; chinese; biryani; momos,2
+north-indian; chinese; biryani; healthy,2
+north-indian; chinese; bar-food; mughlai,2
+gujarati; north-indian; pizza; sandwich,2
+gujarati; american; street-food,2
+north-indian; biryani; gujarati; sandwich,2
+south-indian; north-indian; gujarati,2
+south-indian; north-indian; chinese; maharashtrian,2
+south-indian; momos,2
+south-indian; chinese; sandwich,2
+south-indian; kerala; biryani,2
+south-indian; hyderabadi; north-indian; biryani; chinese,2
+chinese; rolls; north-indian,2
+chinese; rolls; momos,2
+north-indian; chinese; american; rolls,2
+north-indian; biryani; south-indian; chinese,2
+north-indian; biryani; seafood,2
+north-indian; biryani; italian; continental,2
+biryani; seafood; north-indian,2
+gujarati; north-indian; momos,2
+gujarati; north-indian; maharashtrian,2
+chinese; pizza; rolls,2
+chinese; pizza; momos; sandwich,2
+chinese; pizza; momos,2
+chinese; seafood,2
+south-indian; north-indian; street-food; coffee,2
+beverages; desserts; sandwich,2
+chinese; sandwich; pizza; italian,2
+american; chinese; rolls; north-indian,2
+american; chinese; pizza; sandwich,2
+street-food; chinese; gujarati,2
+gujarati; north-indian; chinese; continental,2
+biryani; pizza,2
+biryani; north-indian; rolls; street-food,2
+north-indian; biryani; chinese; seafood,2
+north-indian; biryani; chinese; sandwich,2
+north-indian; biryani; chinese; rolls,2
+chinese; italian; north-indian,2
+beverages; american; momos,2
+chinese; pizza; coffee; american,2
+chinese; pizza; american; sandwich,2
+street-food; american; north-indian,2
+street-food; american; maharashtrian,2
+street-food; chinese; american; pizza,2
+biryani; middle-eastern,2
+gujarati; north-indian; south-indian; sandwich,2
+gujarati; rolls; street-food,2
+north-indian; biryani; chinese; mexican,2
+gujarati; rajasthani; street-food,2
+gujarati; rajasthani; chinese; north-indian,2
+gujarati; pizza; sandwich; american,2
+chinese; pizza; sandwich; street-food,2
+chinese; pizza; sandwich; american,2
+momos; pizza; rolls,2
+middle-eastern; north-indian; mughlai,2
+gujarati; south-indian; chinese; street-food,2
+asian; pizza; italian,2
+asian; north-indian; chinese; sandwich,2
+north-indian; asian; italian; mexican,2
+north-indian; asian; continental,2
+north-indian; asian; coffee; pizza,2
+north-indian; asian; biryani; continental,2
+north-indian; biryani; coffee; chinese,2
+biryani; mughlai,2
+chinese; north-indian; rolls; momos,2
+street-food; biryani; north-indian,2
+street-food; american; sandwich; chinese,2
+american; continental; sandwich; north-indian,2
+american; chinese; street-food; coffee,2
+bakery; desserts; continental,2
+north-indian; american; mughlai,2
+chinese; north-indian; momos,2
+['thai'],2
+street-food; gujarati; healthy,2
+street-food; gujarati; biryani,2
+street-food; chinese; south-indian; sandwich,2
+street-food; gujarati; pizza,2
+beverages; bakery,2
+beverages; american; sandwich; rolls,2
+momos; pizza,2
+momos; north-indian; chinese,2
+momos; middle-eastern; mexican,2
+momos; asian; chinese,2
+momos; american,2
+momos; sandwich,2
+street-food; healthy; gujarati,2
+street-food; gujarati; sandwich,2
+['mughlai',2
+american; beverages; italian; chinese,2
+street-food; north-indian; chinese; bengali,2
+gujarati; street-food; south-indian,2
+gujarati; street-food; sandwich; pizza,2
+gujarati; street-food; sandwich,2
+gujarati; seafood,2
+middle-eastern; mexican; pizza,2
+middle-eastern; italian,2
+momos; japanese; asian; korean,2
+momos; chinese; north-indian,2
+healthy; gujarati,2
+healthy; continental,2
+gujarati; south-indian; north-indian; street-food,2
+beverages; desserts; chinese,2
+street-food; maharashtrian; north-indian,2
+chinese; north-indian; american; coffee,2
+chinese; north-indian; healthy,2
+middle-eastern; sandwich; rolls,2
+mexican; north-indian; asian; italian,2
+middle-eastern; continental; healthy,2
+mexican; healthy; sandwich; rolls,2
+mexican; street-food; american,2
+gujarati; street-food; south-indian; north-indian,2
+healthy; north-indian; chinese,2
+healthy; north-indian; biryani,2
+bakery; continental,2
+bakery; coffee; sandwich,2
+street-food; italian; sandwich,2
+street-food; north-indian; desserts; chinese,2
+healthy; italian; continental; asian,2
+healthy; middle-eastern; pizza; italian,2
+healthy; middle-eastern,2
+gujarati; street-food; maharashtrian,2
+mexican; american; sandwich; rolls,2
+maharashtrian; street-food; north-indian,2
+maharashtrian; south-indian; chinese,2
+maharashtrian; sandwich,2
+maharashtrian; north-indian; sandwich; street-food,2
+maharashtrian; gujarati,2
+maharashtrian; chinese,2
+middle-eastern; biryani,2
+chinese; north-indian; momos; street-food,2
+chinese; north-indian; asian; seafood,2
+street-food; pizza; north-indian,2
+street-food; pizza; italian,2
+indian; continental; asian; italian,2
+korean; momos,2
+chinese; momos; rolls; pizza,2
+street-food; rolls; north-indian,2
+beverages; healthy; sandwich,2
+street-food; north-indian; pizza,2
+street-food; north-indian; mughlai; seafood,2
+tea; american,2
+street-food; south-indian; sandwich; pizza,2
+healthy; indian,2
+healthy; sandwich; beverages; coffee,2
+healthy; sandwich; american,2
+healthy; pizza,2
+maharashtrian; gujarati; street-food,2
+italian; sandwich; street-food,2
+indian; american,2
+biryani; south-indian; north-indian,2
+tea; pizza; american,2
+tea; coffee; sandwich,2
+biryani; north-indian; rolls,2
+thai; italian; mexican,2
+thai; chinese,2
+bakery; beverages; pizza; american,2
+beverages; coffee; bakery,2
+tea; beverages; street-food; american,2
+tea; beverages; sandwich; pizza,2
+tea; beverages; sandwich; american,2
+tea; beverages; pizza; sandwich,2
+street-food; sandwich; rolls; american,2
+indian; chinese; sandwich,2
+italian; mexican; north-indian,2
+italian; mexican; middle-eastern; healthy,2
+continental; american; south-indian; chinese,2
+coffee; sandwich; mexican,2
+tea; beverages; gujarati,2
+'bengali',2
+chinese; mexican; north-indian,2
+tea; coffee; beverages; chinese,2
+'hyderabadi'],2
+'hyderabadi',2
+chinese; japanese; asian,2
+italian; american; pizza,2
+italian; american; mexican,2
+italian; mexican; middle-eastern,2
+italian; healthy; sandwich,2
+italian; healthy; pizza,2
+chinese; american; coffee,2
+biryani; thali,2
+tea; sandwich; street-food; rolls,1
+tea; mexican; pizza,1
+tea; south-indian; north-indian; chinese,1
+tea; south-indian; pizza; sandwich,1
+tea; south-indian; street-food,1
+tea; street-food; american,1
+tea; pizza; sandwich; north-indian,1
+tea; pizza; sandwich; street-food,1
+tea; pizza; street-food,1
+tea; sandwich; american,1
+thai; chinese; asian; momos,1
+thai; chinese; healthy; sandwich,1
+tea; italian; rolls; street-food,1
+tea; north-indian; sandwich; street-food,1
+chinese; mexican; thai; italian,1
+chinese; mexican; rolls,1
+chinese; mexican; pizza; italian,1
+chinese; mexican; italian; sandwich; rolls,1
+tea; sandwich; north-indian; chinese,1
+thai; north-indian; italian; chinese,1
+tea; coffee; beverages; pizza,1
+'korean'],1
+'kerala',1
+'japanese',1
+tea; desserts; street-food,1
+tea; desserts; beverages,1
+tea; desserts,1
+street-food; south-indian; sandwich; american,1
+street-food; south-indian; pizza,1
+chinese; mexican,1
+indian; chinese; asian; continental,1
+italian; asian; north-indian; continental,1
+italian; asian; chinese,1
+italian; american; street-food,1
+italian; american; middle-eastern,1
+italian; american; continental; korean,1
+italian; american; chinese; pizza,1
+italian; american; asian,1
+indian; south-indian; gujarati,1
+healthy; sandwich; pizza; italian,1
+italian; continental; mexican,1
+italian; continental; indian; mexican,1
+italian; continental; healthy; american,1
+italian; continental; healthy,1
+italian; coffee; american; chinese,1
+italian; chinese; street-food,1
+italian; continental; north-indian,1
+italian; continental; mexican; asian,1
+italian; continental; mexican; american,1
+biryani; north-indian; mughlai; seafood,1
+biryani; north-indian; mughlai; chinese; seafood,1
+chinese; american; biryani,1
+biryani; street-food; north-indian; mughlai; rolls,1
+biryani; south-indian; street-food,1
+biryani; south-indian; north-indian; chinese,1
+biryani; south-indian; kerala,1
+biryani; south-indian; hyderabadi; north-indian; mughlai,1
+italian; chinese; continental; north-indian,1
+italian; chinese; continental,1
+italian; chinese; asian; japanese,1
+indian; seafood,1
+indian; rolls,1
+italian; mexican; continental; chinese,1
+italian; mexican; continental,1
+italian; mexican; chinese; north-indian,1
+italian; mexican; chinese; continental,1
+italian; mexican; asian; continental,1
+italian; mexican; american; sandwich,1
+italian; japanese; mexican; north-indian,1
+italian; japanese,1
+italian; indian; middle-eastern; mexican,1
+italian; indian; mexican; chinese,1
+italian; indian; continental,1
+italian; healthy; mexican,1
+italian; healthy; chinese; pizza,1
+italian; gujarati; north-indian,1
+italian; continental; sandwich,1
+italian; continental; north-indian; south-indian,1
+italian; mexican; north-indian; continental,1
+healthy; sandwich; mexican,1
+healthy; sandwich; maharashtrian; pizza,1
+indian; italian; pizza; mexican; middle-eastern,1
+indian; italian; pizza; american; sandwich,1
+indian; gujarati; healthy; north-indian,1
+indian; continental; north-indian; italian; asian,1
+indian; continental; healthy; american,1
+indian; continental; american,1
+indian; coffee,1
+indian; chinese; thai; italian; pizza,1
+healthy; north-indian; street-food,1
+healthy; north-indian; sandwich; rolls,1
+italian; mexican; north-indian; biryani,1
+italian; mexican; indian; continental,1
+italian; mexican; continental; pizza,1
+italian; pizza; continental,1
+italian; pizza; american; sandwich; rolls,1
+italian; street-food; gujarati,1
+italian; pizza; american; momos,1
+italian; north-indian; south-indian; biryani,1
+italian; north-indian; mexican; chinese,1
+italian; north-indian; chinese; mughlai,1
+italian; north-indian; asian; continental,1
+italian; middle-eastern; pizza,1
+italian; middle-eastern; mexican,1
+italian; middle-eastern; continental,1
+italian; middle-eastern,1
+italian; mexican; street-food,1
+italian; mexican; sandwich; american,1
+italian; mexican; north-indian; street-food,1
+italian; mexican; north-indian; pizza,1
+bakery; chinese; north-indian,1
+bakery; biryani,1
+bakery; bengali,1
+bakery; asian,1
+bakery; american; street-food,1
+bakery; american; rolls; sandwich,1
+bakery; american; pizza,1
+korean; italian,1
+bakery; american,1
+italian; sandwich; momos,1
+italian; rolls; pizza,1
+italian; pizza; street-food,1
+italian; pizza; sandwich,1
+italian; pizza; rolls; momos,1
+italian; pizza; mexican; thai,1
+italian; pizza; healthy,1
+italian; sandwich; rolls; thai,1
+healthy; north-indian; rolls; sandwich,1
+healthy; north-indian; pizza,1
+healthy; north-indian; maharashtrian,1
+healthy; north-indian; italian; pizza,1
+indian; bar-food,1
+indian; asian; thai; american; mexican,1
+indian; asian,1
+healthy; thai; chinese; continental,1
+healthy; street-food; north-indian,1
+healthy; south-indian; chinese,1
+healthy; south-indian,1
+healthy; seafood; thai; asian,1
+healthy; italian,1
+italian; sandwich; rolls; street-food,1
+italian; sandwich; pizza,1
+healthy; sandwich; american; street-food,1
+healthy; rolls; sandwich,1
+healthy; pizza; italian; continental,1
+healthy; pizza; italian,1
+healthy; pizza; chinese,1
+healthy; chinese; sandwich; rolls,1
+healthy; chinese; sandwich,1
+korean; chinese,1
+japanese; mexican; continental; italian,1
+japanese; korean; chinese,1
+japanese; korean; american; asian,1
+japanese; chinese; thai,1
+japanese; asian; korean,1
+japanese; asian,1
+italian; street-food; sandwich; rolls,1
+italian; street-food; momos,1
+mexican; chinese; north-indian,1
+maharashtrian; gujarati; sandwich,1
+maharashtrian; chinese; healthy,1
+maharashtrian; biryani; mughlai,1
+maharashtrian; american; sandwich,1
+korean; north-indian,1
+korean; japanese; momos; chinese,1
+korean; japanese; asian; italian,1
+korean; japanese; asian,1
+korean; continental; asian,1
+korean; chinese; thai,1
+healthy; indian; north-indian,1
+healthy; indian; continental,1
+healthy; gujarati; street-food,1
+healthy; gujarati; sandwich,1
+healthy; sandwich; coffee,1
+maharashtrian; south-indian; sandwich,1
+maharashtrian; south-indian; pizza; chinese,1
+mexican; italian; pizza; sandwich,1
+mexican; italian; pizza; american,1
+maharashtrian; seafood; biryani; rolls,1
+maharashtrian; sandwich; street-food,1
+maharashtrian; rolls; sandwich,1
+maharashtrian; pizza; sandwich,1
+maharashtrian; pizza,1
+maharashtrian; north-indian; street-food,1
+maharashtrian; north-indian; south-indian; biryani,1
+maharashtrian; north-indian; mughlai; street-food,1
+maharashtrian; north-indian; chinese; sandwich,1
+maharashtrian; north-indian; biryani,1
+maharashtrian; indian,1
+mexican; chinese; pizza; sandwich,1
+mexican; chinese; italian,1
+healthy; bar-food,1
+healthy; american; sandwich,1
+healthy; american; rolls; sandwich,1
+gujarati; tea; indian; north-indian,1
+healthy; north-indian; indian; rolls,1
+healthy; north-indian; continental; chinese,1
+healthy; north-indian; biryani; chinese,1
+healthy; mexican; rolls,1
+gujarati; street-food; north-indian; chinese,1
+mexican; bar-food,1
+mexican; asian; continental; north-indian,1
+mexican; asian,1
+mexican; american,1
+maharashtrian; street-food; south-indian,1
+maharashtrian; street-food; pizza; sandwich,1
+middle-eastern; healthy; italian; sandwich,1
+middle-eastern; continental; pizza,1
+middle-eastern; continental; italian,1
+mexican; italian; pizza,1
+mexican; italian; middle-eastern,1
+mexican; italian; healthy; american,1
+mexican; italian; continental; north-indian,1
+mexican; italian; continental; healthy,1
+mexican; italian; chinese; sandwich,1
+mexican; italian; chinese,1
+mexican; italian; american,1
+mexican; healthy; italian; sandwich; rolls,1
+mexican; street-food; chinese,1
+mexican; sandwich; american,1
+mexican; sandwich,1
+mexican; chinese; italian; continental,1
+middle-eastern; american; rolls,1
+middle-eastern; american; momos,1
+mexican; street-food; south-indian; chinese,1
+middle-eastern; sandwich; seafood; bar-food,1
+middle-eastern; pizza; italian,1
+middle-eastern; pizza,1
+middle-eastern; north-indian; mughlai; american,1
+mexican; rolls; sandwich,1
+mexican; pizza; sandwich; rolls; italian,1
+mexican; pizza; italian; sandwich,1
+mexican; pizza; italian; asian,1
+mexican; pizza; italian,1
+mexican; north-indian; mughlai; pizza,1
+mexican; north-indian,1
+mexican; middle-eastern; italian,1
+mexican; italian; street-food,1
+gujarati; street-food; indian; continental,1
+gujarati; street-food; indian,1
+gujarati; street-food; chinese; north-indian,1
+gujarati; street-food; biryani,1
+gujarati; street-food; asian,1
+gujarati; street-food; american; rolls,1
+healthy; continental; sandwich; middle-eastern,1
+healthy; continental; mexican; chinese,1
+healthy; continental; asian,1
+healthy; coffee,1
+healthy; chinese; street-food,1
+bakery; desserts; chinese; italian,1
+bakery; desserts; american; sandwich,1
+middle-eastern; chinese,1
+middle-eastern; bar-food,1
+middle-eastern; american; sandwich,1
+bakery; continental; healthy; chinese,1
+bakery; coffee; bar-food,1
+gujarati; street-food; sandwich; north-indian,1
+gujarati; street-food; rolls,1
+gujarati; street-food; pizza; sandwich,1
+gujarati; south-indian; asian; street-food,1
+middle-eastern; mughlai; american,1
+middle-eastern; mughlai,1
+middle-eastern; mexican; american,1
+middle-eastern; italian; mexican; chinese,1
+middle-eastern; healthy; north-indian; italian,1
+momos; continental; american; rolls,1
+momos; chinese; street-food; sandwich,1
+momos; chinese; sandwich; pizza,1
+middle-eastern; chinese; south-indian; hyderabadi,1
+middle-eastern; chinese; biryani; american,1
+mughlai; north-indian; chinese; street-food,1
+mughlai; north-indian; chinese; sandwich,1
+mughlai; north-indian; biryani,1
+momos; chinese; continental,1
+momos; chinese; asian; thai,1
+middle-eastern; street-food; north-indian,1
+middle-eastern; seafood,1
+momos; sandwich; italian; healthy,1
+momos; sandwich; gujarati,1
+momos; rolls; sandwich,1
+momos; rolls; pizza,1
+momos; pizza; american; sandwich,1
+momos; pizza; american; chinese,1
+middle-eastern; north-indian; chinese,1
+bakery; desserts; american; continental,1
+bakery; desserts; american,1
+momos; street-food; sandwich; rolls,1
+north-indian; american; middle-eastern; pizza,1
+north-indian; american; middle-eastern,1
+north-indian; american; italian; mexican,1
+north-indian; american; healthy,1
+north-indian; american; chinese; sandwich; rolls,1
+north-indian; american; chinese; healthy,1
+north-indian; american; biryani; italian,1
+momos; north-indian; south-indian; chinese,1
+momos; north-indian; rolls,1
+momos; north-indian; middle-eastern,1
+momos; north-indian,1
+momos; japanese; korean,1
+mughlai; north-indian; street-food,1
+mughlai; north-indian; seafood,1
+mughlai; north-indian; indian,1
+gujarati; sandwich; rolls; street-food,1
+gujarati; sandwich; rolls,1
+gujarati; sandwich; pizza; street-food,1
+gujarati; sandwich; pizza; american,1
+gujarati; sandwich; north-indian; street-food,1
+gujarati; sandwich; chinese; rolls,1
+gujarati; south-indian; sandwich; street-food,1
+gujarati; south-indian; pizza; sandwich,1
+gujarati; south-indian; north-indian; chinese,1
+bakery; desserts; coffee; tea,1
+gujarati; rolls,1
+gujarati; rajasthani; thali,1
+mughlai; chinese; north-indian,1
+mughlai; chinese; italian; continental; american,1
+mughlai; american; middle-eastern,1
+mughlai; american,1
+north-indian; asian; italian,1
+north-indian; asian; healthy; mughlai,1
+north-indian; american; biryani; chinese,1
+mughlai; street-food,1
+mughlai; seafood; north-indian,1
+mughlai; seafood,1
+mughlai; rolls; north-indian,1
+mughlai; pizza; sandwich,1
+north-indian; asian; chinese; pizza,1
+north-indian; asian; chinese; italian,1
+north-indian; asian; chinese; biryani,1
+north-indian; asian; chinese,1
+north-indian; asian; biryani; chinese,1
+north-indian; american; seafood,1
+mughlai; north-indian; american,1
+mughlai; middle-eastern; north-indian,1
+north-indian; asian; mexican; continental,1
+asian; thai; japanese,1
+asian; thai; chinese,1
+asian; thai,1
+asian; tea; healthy,1
+asian; street-food; sandwich,1
+asian; street-food; north-indian,1
+north-indian; american; sandwich; pizza,1
+north-indian; american; rolls,1
+north-indian; american; pizza; middle-eastern,1
+north-indian; american; mughlai; continental,1
+asian; pizza; american; chinese,1
+asian; pizza,1
+asian; north-indian; mexican; biryani,1
+north-indian; asian; korean,1
+north-indian; asian; italian; continental,1
+north-indian; asian; continental; mughlai,1
+gujarati; rajasthani; mexican,1
+gujarati; rajasthani; bengali,1
+gujarati; pizza; street-food,1
+gujarati; pizza; chinese,1
+gujarati; south-indian; north-indian; american,1
+gujarati; south-indian; north-indian,1
+gujarati; south-indian; healthy; street-food,1
+gujarati; south-indian; chinese; sandwich,1
+gujarati; north-indian; street-food; mexican,1
+gujarati; north-indian; street-food; chinese,1
+north-indian; asian; continental; mexican,1
+north-indian; asian; continental; healthy,1
+north-indian; asian; continental; chinese,1
+north-indian; asian; pizza; italian,1
+north-indian; asian; pizza,1
+gujarati; sandwich; chinese,1
+gujarati; sandwich; american,1
+gujarati; rolls; street-food; maharashtrian,1
+gujarati; north-indian; mughlai; street-food,1
+gujarati; north-indian; mughlai; south-indian,1
+asian; street-food,1
+asian; south-indian,1
+asian; pizza; north-indian; continental,1
+north-indian; biryani; chinese; italian,1
+north-indian; biryani; chinese; indian,1
+north-indian; biryani; chinese; healthy,1
+north-indian; biryani; chinese; gujarati,1
+north-indian; biryani; asian; thai,1
+north-indian; biryani; asian; continental,1
+north-indian; bengali; mughlai; chinese,1
+north-indian; asian; continental; street-food,1
+north-indian; bengali; biryani,1
+north-indian; bar-food; street-food,1
+north-indian; biryani; healthy; continental,1
+north-indian; biryani; gujarati; rajasthani,1
+north-indian; biryani; continental; mexican,1
+north-indian; biryani; continental,1
+biryani; mexican; north-indian; pizza,1
+biryani; mexican; italian; chinese,1
+asian; street-food; chinese,1
+asian; street-food; american,1
+gujarati; north-indian; street-food; asian,1
+gujarati; north-indian; south-indian; rajasthani,1
+gujarati; north-indian; south-indian; maharashtrian,1
+gujarati; north-indian; south-indian; biryani,1
+gujarati; north-indian; seafood,1
+gujarati; north-indian; sandwich; pizza,1
+gujarati; north-indian; mughlai; chinese,1
+gujarati; north-indian; mughlai; biryani,1
+gujarati; north-indian; mughlai,1
+gujarati; north-indian; italian; street-food,1
+gujarati; north-indian; continental,1
+gujarati; north-indian; chinese; south-indian,1
+gujarati; pizza,1
+gujarati; north-indian; street-food; south-indian,1
+gujarati; north-indian; street-food; sandwich,1
+biryani; sandwich; north-indian,1
+biryani; north-indian; street-food; healthy,1
+biryani; north-indian; seafood; street-food,1
+biryani; north-indian; seafood; mughlai,1
+biryani; north-indian; seafood; american,1
+biryani; north-indian; rolls; mughlai,1
+north-indian; biryani; chinese; sandwich; rolls,1
+north-indian; biryani; pizza; asian,1
+north-indian; biryani; pizza; american,1
+north-indian; biryani; pizza,1
+north-indian; biryani; mughlai; seafood,1
+north-indian; biryani; mughlai; momos,1
+north-indian; biryani; mughlai; continental,1
+north-indian; biryani; momos; street-food,1
+north-indian; biryani; momos,1
+north-indian; biryani; middle-eastern,1
+north-indian; biryani; mexican,1
+north-indian; biryani; korean,1
+north-indian; biryani; italian; pizza,1
+north-indian; biryani; italian; chinese,1
+north-indian; biryani; italian,1
+north-indian; biryani; healthy; italian,1
+biryani; maharashtrian; seafood,1
+north-indian; chinese; asian; mughlai,1
+north-indian; chinese; asian; healthy,1
+north-indian; chinese; asian; gujarati,1
+north-indian; chinese; asian; continental,1
+north-indian; chinese; asian; american,1
+north-indian; chinese; american; italian,1
+north-indian; biryani; street-food; chinese,1
+north-indian; biryani; south-indian,1
+north-indian; biryani; sandwich; chinese,1
+north-indian; biryani; rolls; street-food,1
+north-indian; biryani; rolls; middle-eastern,1
+north-indian; biryani; rolls; chinese,1
+north-indian; biryani; rajasthani,1
+north-indian; biryani; pizza; italian,1
+north-indian; chinese; bengali; mughlai,1
+north-indian; chinese; bengali,1
+gujarati; north-indian; biryani; south-indian,1
+gujarati; north-indian; biryani; mughlai,1
+gujarati; momos; rolls; street-food,1
+gujarati; mexican; healthy,1
+gujarati; maharashtrian; street-food,1
+gujarati; maharashtrian; sandwich,1
+gujarati; maharashtrian; north-indian; street-food,1
+gujarati; maharashtrian; north-indian; biryani,1
+gujarati; maharashtrian; american; sandwich,1
+gujarati; north-indian; sandwich,1
+gujarati; north-indian; rolls,1
+gujarati; north-indian; rajasthani; street-food,1
+gujarati; italian; continental; mexican,1
+gujarati; healthy; south-indian,1
+north-indian; chinese; asian; south-indian,1
+north-indian; chinese; asian; sandwich; rolls,1
+gujarati; continental; bar-food,1
+gujarati; chinese; street-food,1
+gujarati; chinese; sandwich,1
+gujarati; chinese; pizza; sandwich,1
+gujarati; chinese; north-indian; rajasthani,1
+gujarati; chinese; north-indian; continental,1
+gujarati; north-indian; chinese; healthy,1
+gujarati; chinese; continental; north-indian,1
+north-indian; chinese; biryani; seafood,1
+north-indian; chinese; biryani; indian,1
+north-indian; chinese; biryani; continental,1
+north-indian; chinese; biryani; american,1
+north-indian; chinese; beverages; sandwich,1
+north-indian; chinese; healthy; american,1
+north-indian; chinese; gujarati; sandwich,1
+north-indian; chinese; gujarati; indian,1
+asian; italian; continental,1
+asian; italian; chinese; north-indian,1
+north-indian; chinese; mexican; gujarati,1
+north-indian; chinese; mexican; asian,1
+north-indian; chinese; maharashtrian; south-indian,1
+north-indian; chinese; continental; sandwich,1
+north-indian; chinese; continental; mughlai,1
+north-indian; chinese; continental; mexican,1
+north-indian; chinese; continental; gujarati,1
+north-indian; chinese; italian; japanese,1
+north-indian; chinese; italian; gujarati,1
+north-indian; chinese; italian; asian,1
+north-indian; chinese; italian; american,1
+north-indian; chinese; indian; mughlai,1
+gujarati; healthy; north-indian,1
+gujarati; healthy; indian,1
+gujarati; biryani; street-food,1
+gujarati; biryani; sandwich; rolls,1
+gujarati; biryani; north-indian; chinese,1
+gujarati; bengali; north-indian,1
+gujarati; bengali,1
+gujarati; asian,1
+gujarati; american; sandwich; pizza,1
+gujarati; american; pizza; sandwich,1
+gujarati; american; pizza,1
+north-indian; chinese; healthy; pizza,1
+north-indian; chinese; healthy; mughlai,1
+north-indian; chinese; healthy; gujarati,1
+north-indian; chinese; healthy; continental,1
+north-indian; chinese; healthy; biryani,1
+asian; italian; north-indian; continental,1
+asian; italian; japanese,1
+bakery; gujarati,1
+bakery; desserts; street-food; italian,1
+bakery; desserts; rolls,1
+bakery; desserts; north-indian; punjabi; chinese,1
+north-indian; chinese; italian; middle-eastern,1
+north-indian; chinese; middle-eastern,1
+north-indian; chinese; mexican; thai,1
+asian; north-indian; chinese; italian,1
+asian; north-indian; chinese,1
+asian; north-indian; american; chinese,1
+asian; korean,1
+asian; japanese; thai,1
+north-indian; chinese; indian; american,1
+north-indian; chinese; healthy; street-food,1
+gujarati; chinese; american; rolls,1
+gujarati; chinese; american; pizza,1
+chinese; asian; rolls,1
+chinese; asian; american; sandwich,1
+chinese; american; south-indian; north-indian,1
+chinese; american; sandwich; south-indian,1
+chinese; american; pizza; sandwich,1
+desserts; south-indian; pizza,1
+north-indian; chinese; mughlai; pizza,1
+north-indian; chinese; mughlai; middle-eastern,1
+north-indian; chinese; mughlai; healthy,1
+north-indian; chinese; mughlai; coffee,1
+north-indian; chinese; momos; street-food,1
+north-indian; chinese; momos; rolls,1
+north-indian; chinese; maharashtrian; italian,1
+goan; north-indian,1
+desserts; street-food; south-indian,1
+bakery; gujarati; pizza,1
+north-indian; chinese; mughlai; rolls,1
+north-indian; chinese; sandwich; rolls; pizza,1
+north-indian; chinese; sandwich; mexican,1
+beverages; chinese; continental,1
+beverages; biryani,1
+beverages; bakery; street-food; pizza,1
+biryani; north-indian; middle-eastern; chinese,1
+biryani; north-indian; healthy,1
+biryani; north-indian; chinese; street-food,1
+biryani; north-indian; chinese; rolls,1
+biryani; north-indian; chinese; american,1
+biryani; north-indian; asian,1
+biryani; mughlai; rolls,1
+north-indian; chinese; middle-eastern; mughlai,1
+asian; japanese; korean,1
+chinese; asian; seafood,1
+desserts; north-indian; sandwich; pizza,1
+bakery; desserts; indian; healthy,1
+bakery; desserts; gujarati; thali,1
+bakery; desserts; goan,1
+desserts; street-food; pizza; sandwich,1
+desserts; street-food; north-indian; south-indian,1
+desserts; south-indian; street-food,1
+biryani; south-indian; hyderabadi; mughlai,1
+biryani; south-indian; hyderabadi; middle-eastern; chinese,1
+desserts; north-indian; italian,1
+desserts; north-indian; chinese; italian,1
+north-indian; chinese; pizza; rolls,1
+north-indian; chinese; pizza; healthy,1
+north-indian; chinese; pizza; continental,1
+north-indian; chinese; pizza; asian,1
+north-indian; chinese; mughlai; thai,1
+desserts; pizza; middle-eastern,1
+desserts; pizza; chinese,1
+desserts; pizza; beverages,1
+desserts; italian; north-indian,1
+north-indian; chinese; sandwich; continental,1
+north-indian; chinese; sandwich; biryani,1
+north-indian; chinese; sandwich; american,1
+north-indian; chinese; rolls; sandwich,1
+north-indian; chinese; rolls; middle-eastern,1
+north-indian; chinese; rolls; biryani,1
+north-indian; chinese; rajasthani; continental,1
+north-indian; chinese; south-indian; italian,1
+north-indian; chinese; south-indian; healthy,1
+north-indian; chinese; punjabi; rajasthani,1
+desserts; north-indian; south-indian; street-food,1
+desserts; north-indian; south-indian; chinese,1
+north-indian; continental; asian; biryani,1
+north-indian; chinese; south-indian; continental,1
+north-indian; chinese; south-indian; american,1
+north-indian; chinese; seafood; asian,1
+north-indian; chinese; sandwich; south-indian,1
+north-indian; chinese; thai; italian; continental,1
+north-indian; chinese; thai; continental,1
+north-indian; chinese; street-food; rolls,1
+north-indian; chinese; sandwich; healthy,1
+desserts; north-indian; chinese; continental,1
+desserts; momos; pizza; american,1
+desserts; momos; american,1
+desserts; momos,1
+desserts; sandwich; continental,1
+desserts; rolls; italian,1
+desserts; pizza; street-food,1
+desserts; north-indian; punjabi; pizza; sandwich,1
+desserts; north-indian; punjabi; italian; continental,1
+desserts; north-indian; punjabi; gujarati; chinese,1
+desserts; north-indian; punjabi; chinese; italian,1
+desserts; north-indian; punjabi; american,1
+desserts; north-indian; italian; continental,1
+desserts; coffee; tea; beverages,1
+north-indian; chinese; street-food; gujarati,1
+north-indian; chinese; street-food; coffee,1
+north-indian; continental; biryani; mexican,1
+north-indian; continental; biryani,1
+north-indian; continental; asian; south-indian,1
+north-indian; continental; asian; pizza,1
+north-indian; continental; asian; mexican,1
+north-indian; continental; asian; italian,1
+north-indian; continental; asian; healthy,1
+north-indian; continental; pizza,1
+north-indian; continental; mughlai; chinese,1
+north-indian; continental; mexican,1
+north-indian; continental; american; asian,1
+north-indian; coffee; sandwich; pizza,1
+north-indian; continental; indian,1
+north-indian; continental; healthy; chinese,1
+north-indian; continental; gujarati; italian,1
+north-indian; continental; chinese; sandwich,1
+north-indian; continental; chinese; pizza,1
+north-indian; continental; chinese; mughlai,1
+north-indian; chinese; street-food; mughlai,1
+desserts; italian; mexican,1
+desserts; indian; pizza; sandwich,1
+desserts; indian; healthy,1
+desserts; north-indian; sandwich,1
+desserts; chinese; continental; mexican,1
+desserts; middle-eastern; gujarati,1
+desserts; mexican; pizza,1
+desserts; mexican; italian; north-indian,1
+desserts; mexican; italian,1
+desserts; maharashtrian,1
+desserts; korean,1
+desserts; japanese,1
+desserts; beverages; bakery; coffee,1
+north-indian; continental; chinese; biryani,1
+north-indian; desserts; street-food; chinese,1
+north-indian; desserts; south-indian; chinese,1
+north-indian; continental; thai; chinese,1
+north-indian; continental; street-food; chinese,1
+north-indian; continental; south-indian; chinese,1
+north-indian; continental; pizza; italian,1
+north-indian; continental; italian; pizza,1
+north-indian; continental; italian; mexican,1
+north-indian; continental; italian; biryani,1
+asian; continental,1
+asian; chinese; thai; momos,1
+asian; chinese; thai,1
+asian; chinese; north-indian,1
+north-indian; gujarati; indian; continental,1
+north-indian; gujarati; indian; chinese,1
+north-indian; gujarati; continental; pizza,1
+biryani; chinese; mughlai; north-indian,1
+north-indian; continental; chinese; gujarati,1
+desserts; coffee; tea,1
+desserts; coffee; italian; bakery,1
+desserts; chinese; street-food,1
+desserts; chinese; pizza; continental; healthy,1
+asian; continental; mexican,1
+asian; continental; japanese; italian,1
+asian; continental; indian; italian,1
+asian; continental; chinese,1
+biryani; chinese; gujarati; north-indian,1
+biryani; chinese; american; rolls,1
+biryani; maharashtrian,1
+biryani; indian,1
+biryani; gujarati; maharashtrian; north-indian; mughlai,1
+biryani; gujarati,1
+beverages; chinese; rolls,1
+beverages; chinese; pizza; sandwich,1
+beverages; chinese; pizza; italian,1
+beverages; chinese; korean,1
+north-indian; gujarati; chinese; indian,1
+north-indian; gujarati; biryani; chinese,1
+north-indian; healthy; chinese; sandwich; rolls,1
+north-indian; healthy; chinese; asian,1
+north-indian; healthy; biryani; chinese,1
+north-indian; healthy; biryani; asian,1
+north-indian; gujarati; street-food; mughlai,1
+north-indian; gujarati; street-food; chinese,1
+north-indian; gujarati; pizza,1
+north-indian; gujarati; italian; thai,1
+north-indian; gujarati; italian,1
+asian; italian,1
+asian; healthy; street-food; north-indian,1
+asian; healthy,1
+asian; gujarati; street-food,1
+asian; gujarati; indian; north-indian,1
+asian; continental; north-indian; italian,1
+asian; continental; north-indian; chinese,1
+north-indian; healthy; pizza,1
+desserts; bengali; maharashtrian,1
+desserts; bakery; italian,1
+desserts; bakery; indian,1
+desserts; bakery; beverages; pizza,1
+desserts; bakery; beverages; bar-food,1
+desserts; gujarati; north-indian,1
+desserts; goan; healthy; continental,1
+desserts; continental; street-food,1
+desserts; continental; pizza; middle-eastern,1
+desserts; continental; chinese,1
+desserts; american; pizza; sandwich; rolls,1
+north-indian; healthy; italian; continental,1
+north-indian; healthy; goan,1
+north-indian; healthy; continental; italian,1
+north-indian; healthy; continental,1
+north-indian; italian; chinese; rajasthani,1
+north-indian; maharashtrian; south-indian; gujarati,1
+north-indian; maharashtrian; south-indian,1
+north-indian; maharashtrian; gujarati; street-food,1
+north-indian; italian; chinese; gujarati,1
+north-indian; italian; chinese; continental,1
+north-indian; italian; asian; healthy,1
+north-indian; indian; rolls,1
+north-indian; indian; continental; mughlai,1
+north-indian; indian; continental; gujarati,1
+north-indian; healthy; sandwich; rolls,1
+north-indian; healthy; sandwich; momos,1
+north-indian; healthy; rolls; street-food,1
+north-indian; italian; sandwich; american,1
+north-indian; italian; mughlai,1
+north-indian; healthy; pizza; asian,1
+bakery; pizza; italian,1
+bakery; pizza; desserts,1
+bakery; pizza; american,1
+bakery; north-indian; south-indian,1
+bakery; north-indian; punjabi; chinese; continental,1
+bakery; maharashtrian,1
+bakery; italian; continental; sandwich,1
+desserts; biryani; chinese; north-indian; mughlai,1
+desserts; beverages; rajasthani; north-indian,1
+desserts; beverages; north-indian; coffee,1
+bakery; indian; healthy,1
+north-indian; italian; mexican; healthy,1
+north-indian; italian; mexican; continental,1
+north-indian; italian; healthy; sandwich,1
+north-indian; italian; healthy; rolls,1
+north-indian; italian; continental; chinese,1
+north-indian; mughlai; american; chinese,1
+north-indian; maharashtrian; gujarati,1
+north-indian; maharashtrian; biryani; mughlai,1
+north-indian; japanese; italian; healthy,1
+north-indian; japanese; chinese,1
+north-indian; japanese,1
+north-indian; italian; thai,1
+north-indian; italian; street-food,1
+north-indian; italian; sandwich; rolls; street-food,1
+north-indian; mexican; pizza; sandwich,1
+north-indian; mexican; korean; american,1
+north-indian; mexican; italian; sandwich; rolls,1
+north-indian; mexican; italian; chinese,1
+north-indian; italian; mexican; sandwich,1
+north-indian; italian; mexican; pizza,1
+desserts; american; beverages,1
+continental; seafood; pizza; healthy,1
+continental; sandwich; american,1
+continental; sandwich,1
+continental; pizza; street-food,1
+continental; north-indian; street-food,1
+continental; north-indian; rajasthani,1
+continental; north-indian; mughlai,1
+continental; north-indian; italian; south-indian,1
+north-indian; mexican; chinese; italian,1
+north-indian; mexican; chinese; continental,1
+north-indian; mexican; chinese,1
+north-indian; mexican; biryani,1
+north-indian; mexican; asian; pizza,1
+north-indian; mexican; asian; chinese,1
+north-indian; maharashtrian; street-food,1
+north-indian; mughlai; biryani; american,1
+continental; north-indian; chinese; italian,1
+continental; north-indian; chinese; healthy,1
+continental; middle-eastern; chinese,1
+continental; middle-eastern,1
+continental; mexican; pizza,1
+continental; mexican; italian; japanese,1
+chinese; american; italian,1
+chinese; coffee; north-indian,1
+north-indian; middle-eastern; sandwich; street-food,1
+north-indian; middle-eastern; sandwich; rolls,1
+north-indian; middle-eastern; mughlai; biryani,1
+north-indian; middle-eastern; italian,1
+american; street-food; north-indian,1
+north-indian; mughlai; chinese; pizza,1
+north-indian; mughlai; chinese; indian,1
+continental; street-food; chinese,1
+chinese; beverages; sandwich; pizza,1
+chinese; beverages,1
+continental; italian; chinese; north-indian,1
+continental; italian; american; healthy,1
+continental; mexican; italian,1
+north-indian; mughlai; biryani; seafood; street-food,1
+north-indian; mughlai; biryani; chinese; street-food,1
+north-indian; mughlai; biryani; chinese; seafood,1
+north-indian; mughlai; continental; asian,1
+north-indian; mughlai; continental,1
+north-indian; mughlai; chinese; south-indian,1
+asian; chinese; middle-eastern; american,1
+north-indian; middle-eastern; street-food,1
+continental; north-indian; healthy; pizza,1
+continental; north-indian; healthy,1
+continental; north-indian; chinese; pizza,1
+north-indian; mughlai; seafood; rolls,1
+asian; chinese; healthy,1
+asian; chinese; continental; north-indian,1
+asian; biryani; chinese,1
+asian; american; chinese; japanese,1
+american; street-food; sandwich,1
+north-indian; mughlai; momos,1
+north-indian; mughlai; middle-eastern; chinese,1
+north-indian; mughlai; middle-eastern; american,1
+north-indian; mughlai; mexican; thai,1
+north-indian; mughlai; chinese; biryani; seafood,1
+chinese; coffee; momos,1
+chinese; biryani; seafood; rolls,1
+chinese; biryani; north-indian; sandwich,1
+chinese; biryani; north-indian; pizza,1
+chinese; biryani; momos; south-indian,1
+north-indian; pizza; coffee; chinese,1
+north-indian; pizza; chinese; sandwich; rolls,1
+north-indian; pizza; asian; chinese,1
+north-indian; mughlai; maharashtrian; american,1
+north-indian; mughlai; maharashtrian,1
+north-indian; mughlai; korean; japanese,1
+north-indian; mughlai; italian; continental,1
+north-indian; mughlai; indian,1
+north-indian; mughlai; healthy; biryani,1
+north-indian; mughlai; gujarati; street-food; chinese,1
+north-indian; mughlai; south-indian; italian,1
+north-indian; mughlai; south-indian; hyderabadi,1
+north-indian; mughlai; south-indian; continental,1
+north-indian; mughlai; south-indian; chinese,1
+north-indian; mughlai; south-indian; biryani; chinese,1
+north-indian; mughlai; south-indian; asian,1
+continental; italian; north-indian; pizza,1
+continental; italian; north-indian; asian,1
+continental; italian; mexican; middle-eastern,1
+continental; italian; korean,1
+chinese; american; north-indian; momos,1
+chinese; american; north-indian; continental,1
+coffee; tea; north-indian; south-indian; punjabi,1
+north-indian; mughlai; rolls,1
+north-indian; mughlai; rajasthani; biryani,1
+north-indian; mughlai; rajasthani,1
+north-indian; mughlai; punjabi,1
+north-indian; pizza; mexican,1
+north-indian; pizza; maharashtrian; biryani,1
+north-indian; pizza; italian; sandwich,1
+north-indian; pizza; italian; chinese,1
+north-indian; pizza; continental,1
+north-indian; punjabi; chinese; mexican,1
+north-indian; punjabi; chinese; italian; pizza,1
+north-indian; mughlai; street-food; desserts,1
+north-indian; mughlai; street-food; chinese,1
+north-indian; punjabi; chinese; american,1
+north-indian; punjabi; biryani,1
+north-indian; punjabi; bengali,1
+north-indian; punjabi; asian,1
+north-indian; punjabi; american,1
+north-indian; pizza; south-indian; chinese,1
+north-indian; mughlai; seafood; middle-eastern,1
+north-indian; mughlai; rolls; biryani,1
+continental; mexican; healthy,1
+continental; mexican,1
+continental; italian; sandwich; pizza,1
+continental; italian; sandwich,1
+continental; healthy; italian; north-indian,1
+continental; healthy,1
+continental; chinese; thai,1
+continental; chinese; north-indian; seafood,1
+continental; chinese; north-indian; pizza,1
+continental; chinese; north-indian; mexican,1
+continental; chinese; biryani; mexican,1
+continental; chinese; asian; italian,1
+north-indian; pizza; rolls,1
+north-indian; punjabi; gujarati; continental,1
+north-indian; punjabi; continental; mexican,1
+north-indian; punjabi; continental,1
+north-indian; punjabi; chinese; south-indian,1
+north-indian; punjabi; chinese; sandwich,1
+north-indian; punjabi; chinese; mughlai,1
+north-indian; punjabi; chinese; momos,1
+north-indian; punjabi; momos,1
+north-indian; punjabi; mexican,1
+north-indian; punjabi; healthy,1
+north-indian; punjabi; chinese; italian; mexican,1
+north-indian; punjabi; chinese; continental; mexican,1
+north-indian; rolls; american,1
+north-indian; rajasthani; south-indian; street-food,1
+north-indian; rajasthani; gujarati; sandwich,1
+north-indian; rajasthani; coffee,1
+north-indian; rajasthani; biryani; chinese,1
+north-indian; rajasthani; biryani,1
+beverages; street-food; chinese; pizza,1
+beverages; street-food; chinese,1
+north-indian; pizza; sandwich; chinese,1
+north-indian; pizza; sandwich; american,1
+continental; healthy; sandwich; rolls,1
+continental; asian; japanese; north-indian,1
+continental; asian; indian,1
+continental; asian,1
+coffee; tea; street-food; north-indian,1
+coffee; tea; street-food; maharashtrian,1
+coffee; tea; street-food; american,1
+coffee; tea; sandwich; chinese,1
+coffee; tea; sandwich; american,1
+coffee; tea; rajasthani,1
+coffee; street-food; italian,1
+beverages; bakery; desserts; italian,1
+biryani; continental; north-indian; mughlai,1
+biryani; continental,1
+biryani; chinese; south-indian; north-indian,1
+biryani; chinese; sandwich,1
+biryani; chinese; pizza,1
+coffee; tea; desserts; american; sandwich,1
+coffee; tea; chinese; italian; mexican,1
+coffee; tea; beverages; street-food,1
+coffee; tea; beverages; rolls,1
+north-indian; sandwich; american; momos,1
+north-indian; sandwich; american,1
+north-indian; rolls; seafood; street-food,1
+north-indian; rolls; mughlai,1
+north-indian; rolls; momos; biryani,1
+north-indian; rolls; momos; american,1
+north-indian; rolls; indian,1
+north-indian; rolls; chinese; momos,1
+north-indian; rolls; american; sandwich,1
+american; sandwich; pizza; chinese,1
+beverages; south-indian; street-food,1
+beverages; bakery; italian; american,1
+north-indian; seafood; biryani; mughlai,1
+north-indian; seafood; biryani; chinese,1
+north-indian; sandwich; street-food; biryani,1
+north-indian; sandwich; south-indian; street-food,1
+north-indian; sandwich; rolls; pizza,1
+north-indian; sandwich; rolls; mexican,1
+north-indian; sandwich; rolls; american; pizza,1
+north-indian; sandwich; pizza; rolls,1
+north-indian; seafood; biryani; street-food,1
+north-indian; sandwich; chinese; healthy,1
+coffee; tea; north-indian,1
+coffee; tea; italian; pizza; american,1
+coffee; tea; indian,1
+coffee; tea; healthy; middle-eastern,1
+coffee; tea; healthy,1
+coffee; tea; gujarati; sandwich,1
+coffee; tea; beverages; healthy,1
+coffee; tea; beverages; gujarati,1
+coffee; tea; beverages; desserts; japanese,1
+coffee; tea; american; sandwich,1
+coffee; street-food; sandwich,1
+coffee; street-food; pizza,1
+coffee; street-food; north-indian,1
+coffee; pizza; street-food; sandwich,1
+coffee; pizza; street-food; momos,1
+american; sandwich; rolls; mexican,1
+american; sandwich; rolls; italian,1
+american; sandwich; pizza; street-food,1
+american; sandwich; pizza; middle-eastern,1
+north-indian; south-indian; chinese; asian,1
+north-indian; south-indian; chinese; american,1
+north-indian; south-indian; chettinad; mughlai,1
+north-indian; south-indian; mughlai; gujarati,1
+north-indian; south-indian; mughlai; continental,1
+north-indian; south-indian; biryani; punjabi; rajasthani,1
+north-indian; south-indian; biryani; mughlai; hyderabadi,1
+north-indian; south-indian; biryani; mughlai,1
+north-indian; south-indian; asian; chinese,1
+north-indian; seafood; mughlai; middle-eastern,1
+north-indian; seafood; mughlai; biryani,1
+north-indian; seafood; healthy,1
+north-indian; south-indian; hyderabadi; seafood,1
+north-indian; south-indian; gujarati; street-food,1
+american; south-indian; street-food,1
+american; south-indian; chinese; north-indian,1
+coffee; sandwich; italian; pizza,1
+coffee; sandwich; healthy,1
+coffee; tea; beverages; momos; japanese,1
+north-indian; south-indian; maharashtrian; chinese,1
+north-indian; south-indian; kerala; seafood; biryani,1
+north-indian; south-indian; kerala; gujarati,1
+north-indian; south-indian; street-food; gujarati,1
+north-indian; south-indian; street-food; chinese,1
+north-indian; south-indian; street-food; biryani,1
+north-indian; south-indian; seafood; american,1
+north-indian; south-indian; seafood,1
+north-indian; south-indian; sandwich; chinese,1
+north-indian; south-indian; continental; chinese,1
+north-indian; south-indian; chinese; mexican,1
+north-indian; south-indian; chinese; japanese,1
+north-indian; south-indian; chinese; italian; sandwich,1
+north-indian; south-indian; pizza; sandwich,1
+north-indian; south-indian; pizza; chinese,1
+north-indian; south-indian; pizza; american,1
+north-indian; south-indian; mughlai,1
+coffee; pizza; sandwich; rolls,1
+coffee; pizza; sandwich; beverages,1
+coffee; pizza; sandwich; american,1
+coffee; pizza; north-indian; chinese,1
+coffee; south-indian; north-indian,1
+coffee; south-indian; kerala; pizza,1
+coffee; south-indian; italian; sandwich,1
+coffee; south-indian; hyderabadi,1
+coffee; south-indian; gujarati; chinese,1
+coffee; sandwich; pizza; mexican,1
+coffee; sandwich; pizza; chinese,1
+bakery; south-indian; pizza; healthy,1
+bakery; south-indian; kerala,1
+north-indian; south-indian; momos,1
+north-indian; south-indian; mexican; italian,1
+bakery; sandwich; pizza,1
+bakery; sandwich; healthy,1
+bakery; pizza; thai,1
+coffee; sandwich; american; chinese,1
+coffee; rolls; pizza; sandwich,1
+coffee; rolls; north-indian,1
+coffee; rolls; chinese,1
+coffee; north-indian; south-indian,1
+coffee; north-indian; sandwich; pizza,1
+north-indian; south-indian; rajasthani; chinese,1
+north-indian; south-indian; punjabi; street-food; chinese,1
+north-indian; south-indian; punjabi; sandwich,1
+north-indian; south-indian; punjabi; chinese; pizza,1
+north-indian; south-indian; punjabi; chinese; american,1
+north-indian; street-food; continental; italian,1
+north-indian; street-food; chinese; sandwich,1
+bakery; street-food; american,1
+coffee; north-indian; italian; middle-eastern,1
+north-indian; street-food; american; chinese,1
+north-indian; street-food; american,1
+north-indian; south-indian; street-food; sandwich,1
+north-indian; south-indian; street-food; pizza,1
+north-indian; thali,1
+north-indian; thai; continental; italian,1
+north-indian; street-food; south-indian; sandwich,1
+north-indian; street-food; rolls,1
+north-indian; street-food; rajasthani,1
+north-indian; street-food; mughlai; seafood,1
+north-indian; south-indian; sandwich,1
+bakery; seafood,1
+bakery; sandwich; street-food,1
+bakery; sandwich; rolls,1
+pizza; american; chinese; rolls,1
+beverages; rolls; street-food,1
+beverages; rolls; middle-eastern,1
+beverages; pizza; sandwich; italian,1
+biryani; bengali; rolls; north-indian,1
+biryani; bar-food,1
+beverages; street-food; north-indian; rolls,1
+north-indian; street-food; mughlai,1
+north-indian; street-food; chinese; mughlai,1
+coffee; north-indian; punjabi; pizza; sandwich,1
+coffee; north-indian; punjabi; gujarati; chinese,1
+coffee; north-indian; punjabi; chinese; italian,1
+coffee; north-indian; pizza; italian,1
+coffee; pizza; mexican; healthy,1
+coffee; pizza; healthy,1
+bakery; street-food; pizza,1
+american; sandwich; healthy; beverages,1
+american; sandwich; bar-food,1
+american; rolls; sandwich; pizza,1
+american; rolls; mughlai,1
+american; rolls; momos,1
+pizza; chinese; sandwich; north-indian,1
+north-indian; street-food; mexican; pizza,1
+north-indian; street-food; maharashtrian; south-indian,1
+north-indian; street-food; indian; mughlai,1
+pizza; american; sandwich; north-indian,1
+pizza; american; sandwich; momos,1
+pizza; american; rolls; italian,1
+pizza; american; north-indian; street-food,1
+pizza; american; middle-eastern; sandwich; rolls,1
+pizza; american; italian; mexican,1
+pizza; american; italian; healthy,1
+coffee; north-indian; italian; continental,1
+coffee; north-indian; italian; chinese,1
+coffee; north-indian; healthy,1
+coffee; north-indian; continental; mexican,1
+coffee; north-indian; continental; italian,1
+coffee; north-indian; continental,1
+coffee; north-indian; chinese; sandwich,1
+bakery; pizza; street-food; sandwich,1
+bakery; pizza; street-food,1
+bakery; pizza; sandwich; american,1
+coffee; north-indian; south-indian; punjabi,1
+coffee; north-indian; american,1
+coffee; momos; street-food,1
+american; sandwich; momos; pizza,1
+american; sandwich; mexican,1
+american; sandwich; italian,1
+coffee; mexican; italian; healthy,1
+coffee; north-indian; pizza; chinese,1
+coffee; north-indian; momos,1
+coffee; north-indian; italian; sandwich,1
+coffee; italian; pizza; sandwich,1
+coffee; italian; pizza; mexican; sandwich,1
+pizza; chinese; rolls; sandwich,1
+pizza; chinese; rolls; momos,1
+pizza; chinese; north-indian; sandwich,1
+pizza; chinese; momos,1
+pizza; chinese; italian; continental,1
+pizza; chinese; coffee,1
+pizza; chinese; american; sandwich,1
+pizza; chinese; american,1
+pizza; biryani,1
+pizza; american; street-food; sandwich; rolls,1
+pizza; north-indian; chinese; south-indian,1
+pizza; north-indian; chinese; sandwich; rolls,1
+pizza; north-indian; chinese; biryani,1
+pizza; gujarati; sandwich,1
+pizza; gujarati,1
+pizza; continental; north-indian,1
+pizza; continental; italian; chinese,1
+pizza; continental; italian; asian,1
+pizza; coffee; street-food,1
+pizza; coffee; sandwich; chinese,1
+pizza; coffee; chinese; beverages,1
+pizza; coffee,1
+pizza; chinese; sandwich; rolls; north-indian,1
+pizza; italian; sandwich; street-food,1
+coffee; momos; sandwich,1
+coffee; mexican; pizza; south-indian,1
+coffee; italian; mexican; sandwich,1
+coffee; italian; mexican; pizza,1
+coffee; italian; mexican; chinese,1
+coffee; italian; mexican; asian,1
+coffee; italian; healthy; chinese,1
+coffee; north-indian; chinese; mexican,1
+coffee; north-indian; chinese; italian,1
+coffee; italian; continental; middle-eastern,1
+pizza; italian; momos,1
+pizza; italian; mexican,1
+pizza; italian; continental,1
+pizza; italian; chinese; sandwich,1
+pizza; indian; asian; italian,1
+pizza; healthy; sandwich; rolls; italian,1
+pizza; north-indian; sandwich,1
+pizza; north-indian; mexican,1
+coffee; gujarati; north-indian,1
+coffee; korean; pizza,1
+coffee; desserts; tea,1
+pizza; momos; sandwich; american,1
+pizza; momos; sandwich,1
+pizza; momos,1
+pizza; middle-eastern,1
+pizza; mexican,1
+pizza; sandwich; american; north-indian,1
+pizza; sandwich; american; momos,1
+pizza; sandwich; american; healthy,1
+pizza; italian; sandwich; chinese,1
+pizza; italian; sandwich; american,1
+coffee; italian; pizza; american,1
+coffee; italian; mughlai; chinese,1
+coffee; italian; middle-eastern,1
+pizza; rolls; street-food,1
+pizza; rolls; south-indian,1
+pizza; north-indian; street-food,1
+pizza; north-indian; seafood; sandwich; rolls,1
+pizza; sandwich; momos,1
+pizza; sandwich; middle-eastern,1
+pizza; sandwich; italian; street-food,1
+pizza; sandwich; italian; chinese,1
+pizza; sandwich; italian; american,1
+pizza; north-indian; chinese; asian,1
+coffee; italian; american; sandwich,1
+coffee; indian; continental; north-indian,1
+coffee; indian; chinese; thai; japanese,1
+coffee; healthy; sandwich,1
+coffee; healthy; pizza,1
+coffee; gujarati; sandwich; street-food,1
+coffee; desserts; japanese,1
+coffee; desserts; italian; pizza,1
+coffee; desserts; italian; asian,1
+coffee; desserts; chinese; continental,1
+coffee; continental; street-food,1
+coffee; continental; sandwich; italian,1
+coffee; beverages; sandwich; street-food,1
+pizza; sandwich; chinese; street-food,1
+pizza; sandwich; chinese; rolls,1
+pizza; sandwich; beverages; american,1
+pizza; sandwich; rolls; street-food,1
+american; pizza; street-food; sandwich,1
+american; pizza; sandwich; rolls; middle-eastern,1
+american; pizza; sandwich; mexican,1
+american; pizza; rolls; sandwich,1
+american; pizza; rolls; middle-eastern,1
+pizza; south-indian; chinese,1
+american; pizza; mexican,1
+rajasthani; gujarati; south-indian; hyderabadi; maharashtrian,1
+rajasthani; gujarati; south-indian,1
+rajasthani; gujarati; north-indian,1
+rajasthani; gujarati; chinese,1
+rajasthani; chinese; north-indian,1
+rajasthani; chinese; gujarati; north-indian,1
+pizza; street-food; gujarati,1
+beverages; north-indian; rajasthani; street-food,1
+beverages; north-indian; punjabi,1
+beverages; north-indian; pizza,1
+pizza; sandwich; healthy,1
+coffee; desserts; rolls,1
+coffee; desserts; pizza; sandwich,1
+coffee; desserts; pizza; continental,1
+rajasthani; north-indian; chinese,1
+rajasthani; north-indian; biryani; mughlai,1
+beverages; north-indian; italian; mexican,1
+beverages; north-indian; continental,1
+beverages; south-indian; sandwich,1
+beverages; south-indian; north-indian,1
+beverages; south-indian; biryani,1
+beverages; sandwich; rolls; street-food,1
+beverages; sandwich; rolls; healthy,1
+beverages; sandwich; rolls,1
+beverages; sandwich; pizza; street-food,1
+beverages; sandwich; italian,1
+beverages; sandwich; coffee,1
+beverages; sandwich; chinese,1
+pizza; street-food; american; sandwich,1
+pizza; south-indian; north-indian; chinese,1
+coffee; continental; italian; sandwich,1
+coffee; continental; italian; pizza,1
+coffee; continental; healthy; sandwich,1
+coffee; continental; chinese,1
+coffee; continental; american; healthy,1
+coffee; chinese; street-food,1
+coffee; chinese; sandwich; pizza,1
+chinese; asian; street-food,1
+rolls; american; pizza,1
+rajasthani; sandwich,1
+rajasthani; north-indian; street-food,1
+rajasthani; north-indian; mughlai; biryani,1
+rajasthani; north-indian; mughlai,1
+rajasthani; north-indian; healthy,1
+rajasthani; north-indian; chinese; street-food,1
+rajasthani; north-indian; chinese; south-indian,1
+sandwich; biryani; north-indian,1
+sandwich; biryani,1
+sandwich; bakery,1
+rolls; north-indian; biryani,1
+rolls; momos; street-food,1
+rolls; middle-eastern; street-food,1
+rolls; italian; street-food,1
+rolls; healthy,1
+rolls; chinese; street-food; sandwich,1
+rolls; chinese; seafood; sandwich,1
+rolls; chinese; mexican,1
+rolls; chinese; indian,1
+rolls; american; street-food,1
+rolls; american; sandwich; momos,1
+coffee; continental; north-indian; healthy,1
+coffee; continental; italian; sandwich; rolls,1
+chinese; gujarati; south-indian; street-food,1
+chinese; gujarati; south-indian,1
+chinese; gujarati; north-indian; mughlai; seafood,1
+chinese; continental; street-food,1
+chinese; continental; south-indian; pizza,1
+chinese; continental; sandwich,1
+coffee; beverages; south-indian; sandwich,1
+coffee; beverages; south-indian,1
+coffee; beverages; italian; pizza,1
+coffee; beverages; italian; middle-eastern,1
+rolls; sandwich; american; italian,1
+rolls; pizza; sandwich; american,1
+rolls; pizza; sandwich,1
+rolls; pizza; american,1
+rolls; north-indian; street-food,1
+rolls; north-indian; chinese; sandwich,1
+sandwich; maharashtrian,1
+sandwich; italian; pizza; healthy,1
+sandwich; italian; pizza; chinese,1
+sandwich; italian; pizza; american,1
+sandwich; american; rolls; pizza,1
+sandwich; american; momos,1
+sandwich; american; italian; mexican,1
+sandwich; american; healthy,1
+rolls; street-food; italian,1
+rolls; street-food; chinese,1
+sandwich; gujarati; street-food,1
+sandwich; gujarati; pizza,1
+sandwich; gujarati; maharashtrian; pizza,1
+rolls; sandwich; north-indian,1
+rolls; sandwich; momos,1
+chinese; asian; south-indian; italian,1
+coffee; beverages; italian; continental,1
+coffee; chinese; north-indian; pizza,1
+coffee; chinese; north-indian; continental,1
+coffee; chinese; momos; asian,1
+coffee; chinese; mexican,1
+coffee; chinese; italian,1
+coffee; chinese; continental,1
+coffee; chinese; asian,1
+coffee; beverages; tea; italian,1
+chinese; bakery; desserts,1
+chinese; asian; thai; middle-eastern,1
+sandwich; continental; healthy,1
+sandwich; continental,1
+sandwich; coffee; pizza; street-food,1
+sandwich; chinese; pizza; american,1
+sandwich; chinese; north-indian; biryani,1
+coffee; beverages; pizza; chinese,1
+coffee; beverages; north-indian; south-indian,1
+coffee; beverages; middle-eastern; mexican,1
+coffee; beverages; mexican; sandwich,1
+bengali; momos,1
+sandwich; italian; north-indian,1
+sandwich; italian; american,1
+sandwich; healthy; street-food,1
+sandwich; healthy; north-indian,1
+sandwich; healthy; italian,1
+sandwich; healthy; continental; rolls,1
+sandwich; healthy; asian,1
+sandwich; north-indian; chinese,1
+sandwich; north-indian; american; street-food,1
+sandwich; mughlai; asian,1
+sandwich; desserts; street-food; american,1
+sandwich; momos; street-food,1
+sandwich; middle-eastern; north-indian,1
+sandwich; middle-eastern; american; north-indian,1
+sandwich; middle-eastern; american,1
+sandwich; mexican; street-food,1
+sandwich; mexican; rolls; pizza,1
+sandwich; north-indian; pizza; street-food,1
+sandwich; north-indian; pizza; american,1
+sandwich; north-indian; healthy; street-food,1
+sandwich; north-indian; coffee,1
+american; pizza; italian; sandwich,1
+american; pizza; coffee,1
+sandwich; italian; north-indian; healthy,1
+coffee; beverages; bakery; continental,1
+coffee; beverages; sandwich; healthy,1
+coffee; beverages; pizza; north-indian,1
+beverages; pizza; italian,1
+beverages; pizza; american; street-food,1
+beverages; pizza; american; sandwich,1
+beverages; north-indian; south-indian,1
+beverages; north-indian; rolls; street-food,1
+sandwich; pizza; american; chinese,1
+sandwich; north-indian; street-food,1
+american; north-indian; pizza; sandwich,1
+american; north-indian; mughlai; chinese; seafood,1
+american; north-indian; mughlai; chinese,1
+american; north-indian; mughlai,1
+american; north-indian; momos,1
+sandwich; pizza; maharashtrian,1
+sandwich; pizza; gujarati,1
+sandwich; pizza; chinese; street-food,1
+sandwich; pizza; chinese; american,1
+beverages; italian; continental; north-indian,1
+bengali; gujarati; street-food; maharashtrian,1
+bengali; gujarati; street-food,1
+bengali; chinese; north-indian,1
+bengali; biryani; rolls; chinese,1
+bar-food; north-indian; chinese,1
+coffee; beverages; indian,1
+coffee; beverages; healthy; american,1
+coffee; beverages; desserts; south-indian,1
+coffee; beverages; desserts; pizza; sandwich,1
+coffee; beverages; desserts; pizza,1
+coffee; beverages; desserts; middle-eastern,1
+coffee; beverages; desserts; mexican,1
+coffee; bakery; desserts,1
+beverages; italian; chinese,1
+beverages; pizza; sandwich; american,1
+coffee; american; street-food,1
+coffee; beverages; bakery,1
+coffee; beverages; american; sandwich,1
+bengali; north-indian; chinese; seafood,1
+bengali; north-indian; biryani; chinese,1
+coffee; american; chinese,1
+sandwich; rolls; middle-eastern,1
+sandwich; rolls; mexican; italian; middle-eastern,1
+sandwich; rolls; biryani; chinese,1
+sandwich; rolls; american; street-food,1
+sandwich; pizza; street-food; south-indian,1
+sandwich; pizza; street-food; chinese,1
+sandwich; pizza; south-indian,1
+sandwich; pizza; rolls; momos,1
+sandwich; street-food; north-indian; south-indian,1
+beverages; italian; healthy,1
+coffee; bakery; tea,1
+coffee; bakery; sandwich,1
+coffee; bakery; italian; pizza,1
+sandwich; street-food; chinese; south-indian,1
+sandwich; street-food; chinese,1
+sandwich; south-indian; street-food; italian,1
+sandwich; south-indian; pizza,1
+sandwich; rolls; seafood,1
+sandwich; rolls; north-indian; gujarati,1
+sandwich; rolls; north-indian; chinese,1
+seafood; pizza; sandwich; american,1
+seafood; pizza,1
+seafood; north-indian; mughlai; chinese,1
+seafood; north-indian; mughlai; biryani,1
+coffee; asian; healthy,1
+coffee; american; street-food; north-indian,1
+american; middle-eastern; pizza; sandwich,1
+seafood; north-indian; mughlai; american,1
+seafood; north-indian; biryani; pizza,1
+seafood; mexican; american; pizza,1
+seafood; gujarati,1
+seafood; chinese; mughlai; north-indian,1
+seafood; chinese,1
+seafood; biryani; north-indian,1
+american; italian; momos,1
+sandwich; street-food; momos,1
+sandwich; street-food; gujarati,1
+chinese; thai; north-indian,1
+chinese; thai; momos; asian,1
+chinese; thai; mexican,1
+chinese; thai; japanese,1
+bar-food; coffee,1
+chinese; street-food; momos; north-indian,1
+chinese; street-food; korean; north-indian,1
+coffee; american; sandwich; street-food,1
+coffee; american; north-indian,1
+coffee; american; momos,1
+chinese; south-indian; sandwich; street-food,1
+chinese; south-indian; sandwich; pizza,1
+south-indian; american; street-food,1
+south-indian; american; sandwich; pizza,1
+south-indian; american; pizza; sandwich,1
+south-indian; american; pizza,1
+seafood; street-food; north-indian; mughlai,1
+seafood; street-food; chinese,1
+seafood; street-food,1
+south-indian; biryani; street-food,1
+south-indian; biryani; chinese,1
+south-indian; continental; chinese; sandwich,1
+south-indian; continental; chinese,1
+american; mexican; rolls,1
+american; mexican; healthy; sandwich,1
+american; maharashtrian; street-food,1
+american; japanese,1
+american; italian; street-food,1
+american; italian; pizza; sandwich; rolls,1
+south-indian; chinese; north-indian; mughlai,1
+south-indian; chinese; north-indian; american,1
+south-indian; chinese; maharashtrian; street-food,1
+south-indian; chinese; italian,1
+american; healthy; italian,1
+chinese; street-food; north-indian; mughlai,1
+chinese; street-food; north-indian; indian,1
+chinese; street-food; north-indian; american,1
+chinese; south-indian; momos,1
+chinese; south-indian; maharashtrian,1
+chinese; south-indian; hyderabadi,1
+chinese; south-indian; healthy,1
+chinese; seafood; north-indian,1
+chinese; seafood; biryani,1
+chinese; street-food; rolls,1
+chinese; sandwich; street-food; rolls,1
+south-indian; chinese; biryani; street-food,1
+south-indian; chinese; biryani,1
+south-indian; chinese; american,1
+south-indian; chettinad; north-indian,1
+south-indian; gujarati; north-indian; chinese,1
+south-indian; gujarati; north-indian,1
+south-indian; gujarati; italian; american,1
+south-indian; gujarati; chinese; street-food,1
+beverages; desserts; sandwich; rolls,1
+south-indian; chinese; street-food; momos,1
+south-indian; chinese; sandwich; street-food,1
+south-indian; chinese; sandwich; pizza,1
+south-indian; chinese; pizza; american,1
+south-indian; kerala; north-indian; mughlai,1
+south-indian; kerala; north-indian,1
+south-indian; italian; pizza,1
+south-indian; italian,1
+south-indian; hyderabadi; street-food; biryani; mughlai,1
+south-indian; hyderabadi; north-indian; mughlai,1
+south-indian; hyderabadi; indian,1
+south-indian; chinese; healthy,1
+south-indian; chinese; gujarati; street-food,1
+chinese; south-indian; pizza; street-food,1
+chinese; south-indian; north-indian; street-food,1
+beverages; mexican; italian; north-indian,1
+beverages; mexican; italian; middle-eastern,1
+beverages; korean,1
+beverages; italian; street-food,1
+beverages; italian; sandwich; street-food,1
+beverages; italian; sandwich,1
+south-indian; maharashtrian; pizza; sandwich,1
+south-indian; kerala; street-food,1
+south-indian; kerala; seafood,1
+south-indian; healthy; pizza; italian,1
+south-indian; healthy,1
+south-indian; gujarati; street-food; chinese,1
+south-indian; north-indian; gujarati; chinese,1
+south-indian; north-indian; continental; chinese,1
+south-indian; mughlai; north-indian,1
+south-indian; mexican,1
+chinese; sandwich; south-indian; street-food,1
+chinese; sandwich; rolls; pizza,1
+chinese; sandwich; north-indian,1
+chinese; sandwich; italian; rolls,1
+chinese; sandwich; italian,1
+chinese; sandwich; healthy; pizza,1
+chinese; sandwich; american; north-indian,1
+chinese; sandwich; american,1
+chinese; rolls; street-food,1
+chinese; street-food; american,1
+chinese; south-indian; street-food; north-indian,1
+chinese; rolls; north-indian; street-food,1
+beverages; desserts; north-indian; italian,1
+beverages; north-indian; chinese; biryani,1
+beverages; north-indian; american; pizza,1
+beverages; mexican; italian; pizza,1
+american; chinese; biryani; north-indian,1
+south-indian; kerala; pizza; american; middle-eastern,1
+south-indian; pizza; american; sandwich,1
+south-indian; pizza; american,1
+south-indian; north-indian; street-food; chinese,1
+south-indian; north-indian; sandwich; pizza,1
+south-indian; north-indian; sandwich; continental,1
+south-indian; north-indian; sandwich,1
+south-indian; north-indian; rolls,1
+south-indian; north-indian; mexican,1
+south-indian; north-indian; maharashtrian; chinese,1
+south-indian; north-indian; maharashtrian; biryani,1
+south-indian; north-indian; maharashtrian,1
+south-indian; north-indian; healthy,1
+south-indian; sandwich; street-food; pizza,1
+beverages; desserts; sandwich; pizza,1
+chinese; pizza; north-indian,1
+chinese; pizza; momos; rolls,1
+chinese; pizza; middle-eastern,1
+chinese; pizza; italian; street-food,1
+south-indian; sandwich; pizza; north-indian,1
+south-indian; sandwich; pizza; american,1
+south-indian; sandwich; north-indian; street-food,1
+south-indian; sandwich; north-indian; chinese,1
+south-indian; sandwich; italian,1
+south-indian; sandwich; american; street-food,1
+south-indian; rolls,1
+south-indian; rajasthani,1
+south-indian; pizza; street-food,1
+south-indian; pizza; sandwich; american,1
+american; chinese; north-indian; biryani,1
+american; chinese; momos; biryani,1
+chinese; north-indian; street-food; rolls,1
+chinese; north-indian; street-food; pizza,1
+beverages; american; continental,1
+chinese; north-indian; street-food; italian,1
+south-indian; street-food; pizza; sandwich,1
+south-indian; street-food; pizza,1
+south-indian; street-food; italian,1
+south-indian; street-food; chinese; sandwich,1
+south-indian; street-food; chinese; north-indian,1
+south-indian; seafood; north-indian; chinese,1
+south-indian; seafood; biryani; chinese,1
+street-food; american; pizza; sandwich,1
+south-indian; sandwich; street-food; chinese,1
+south-indian; sandwich; pizza; rolls,1
+chinese; rolls; north-indian; pizza,1
+chinese; pizza; sandwich; momos,1
+street-food; american; continental; italian,1
+american; healthy,1
+american; chinese; seafood,1
+american; chinese; sandwich; north-indian,1
+american; chinese; sandwich,1
+american; chinese; pizza; momos,1
+street-food; chinese; momos; asian,1
+street-food; chinese; korean,1
+street-food; chinese; italian,1
+chinese; pizza; italian,1
+chinese; pizza; healthy,1
+chinese; pizza; continental,1
+chinese; pizza; american; sandwich; rolls,1
+chinese; north-indian; thai; south-indian,1
+chinese; north-indian; thai; mexican,1
+chinese; north-indian; tea,1
+chinese; north-indian; seafood; american,1
+chinese; north-indian; seafood,1
+chinese; north-indian; sandwich; south-indian,1
+chinese; north-indian; sandwich; rolls,1
+chinese; north-indian; sandwich; pizza,1
+chinese; north-indian; rolls; pizza,1
+chinese; north-indian; rolls; mughlai,1
+chinese; coffee; pizza; american,1
+street-food; chinese; american,1
+street-food; biryani; italian,1
+street-food; bengali,1
+street-food; asian,1
+street-food; desserts; north-indian,1
+street-food; continental; chinese; sandwich,1
+street-food; continental; chinese; north-indian,1
+street-food; continental; american,1
+street-food; italian; north-indian; rolls,1
+street-food; italian; north-indian,1
+street-food; italian; continental,1
+street-food; continental,1
+street-food; coffee; chinese; north-indian,1
+street-food; chinese; sandwich; pizza,1
+street-food; chinese; north-indian; south-indian,1
+street-food; chinese; north-indian; pizza,1
+street-food; chinese; north-indian; biryani,1
+street-food; gujarati; north-indian; mughlai,1
+street-food; gujarati; maharashtrian; north-indian,1
+street-food; chinese; american; south-indian,1
+chinese; north-indian; street-food; gujarati,1
+chinese; north-indian; street-food; biryani,1
+chinese; north-indian; south-indian; pizza,1
+chinese; north-indian; south-indian; mughlai,1
+chinese; italian; sandwich,1
+chinese; italian; pizza; sandwich,1
+chinese; italian; north-indian; biryani,1
+chinese; italian; mexican; north-indian,1
+chinese; italian; continental; sandwich,1
+chinese; italian; continental; asian,1
+chinese; italian; continental,1
+beverages; american; pizza; sandwich,1
+beverages; american; north-indian,1
+chinese; north-indian; middle-eastern,1
+american; bar-food,1
+american; asian; middle-eastern; italian,1
+street-food; gujarati; italian,1
+street-food; gujarati; chinese; north-indian,1
+street-food; gujarati; chinese,1
+street-food; italian; rolls,1
+street-food; north-indian; chinese; pizza,1
+street-food; north-indian; chinese; desserts,1
+street-food; indian; continental,1
+street-food; indian,1
+street-food; healthy; rolls; chinese,1
+street-food; healthy; north-indian,1
+street-food; gujarati; south-indian,1
+street-food; gujarati; pizza; sandwich,1
+street-food; gujarati; pizza; american,1
+street-food; momos; pizza; american,1
+street-food; momos; american,1
+street-food; mexican; italian; north-indian,1
+street-food; mexican; american,1
+street-food; mexican,1
+american; biryani,1
+chinese; italian; sandwich; pizza,1
+chinese; north-indian; pizza; mexican,1
+chinese; north-indian; pizza; italian,1
+chinese; north-indian; pizza; continental,1
+beverages; bakery; continental; healthy,1
+beverages; american; street-food,1
+beverages; american; rolls; sandwich,1
+chinese; continental; italian; north-indian,1
+chinese; continental; italian,1
+chinese; continental; asian; pizza,1
+chinese; north-indian; continental; middle-eastern,1
+street-food; korean,1
+street-food; italian; rolls; sandwich,1
+street-food; north-indian; maharashtrian,1
+street-food; north-indian; indian,1
+street-food; north-indian; healthy,1
+street-food; north-indian; gujarati; sandwich,1
+bengali; street-food; american,1
+bengali; south-indian; north-indian,1
+chinese; north-indian; pizza; american,1
+chinese; north-indian; mughlai; rolls,1
+chinese; north-indian; mughlai; momos,1
+chinese; north-indian; mughlai; indian,1
+chinese; north-indian; mughlai; biryani; street-food,1
+chinese; north-indian; momos; rolls,1
+street-food; momos; sandwich,1
+street-food; pizza; rolls,1
+street-food; pizza; american; sandwich; rolls,1
+street-food; north-indian; south-indian; biryani,1
+beverages; desserts; chinese; north-indian,1
+beverages; continental; italian,1
+street-food; maharashtrian; sandwich,1
+chinese; north-indian; mexican; italian,1
+beverages; continental; healthy; sandwich,1
+beverages; continental; healthy,1
+beverages; healthy; street-food; north-indian,1
+beverages; healthy; sandwich; rolls,1
+beverages; gujarati; street-food,1
+beverages; gujarati; south-indian; street-food,1
+beverages; gujarati; north-indian,1
+beverages; gujarati,1
+beverages; desserts; street-food,1
+beverages; desserts; south-indian; street-food,1
+street-food; north-indian; rolls; momos,1
+street-food; north-indian; pizza; momos,1
+street-food; north-indian; biryani; healthy,1
+chinese; north-indian; continental; gujarati,1
+chinese; north-indian; continental; asian,1
+bengali; street-food; seafood,1
+street-food; sandwich; american; pizza,1
+chinese; north-indian; american; pizza,1
+chinese; mughlai; south-indian; kerala,1
+chinese; north-indian; maharashtrian,1
+chinese; north-indian; italian; healthy,1
+chinese; north-indian; italian; asian,1
+chinese; north-indian; indian,1
+chinese; north-indian; healthy; mexican,1
+chinese; north-indian; gujarati; biryani,1
+street-food; rolls; gujarati,1
+['korean'],1
+street-food; pizza; tea; sandwich,1
+street-food; pizza; south-indian,1
+street-food; pizza; sandwich; rolls,1
+street-food; pizza; sandwich; chinese,1
+street-food; sandwich; maharashtrian,1
+chinese; momos; american,1
+chinese; middle-eastern; rolls,1
+chinese; north-indian; coffee; american,1
+chinese; north-indian; biryani; seafood,1
+chinese; north-indian; biryani; momos,1
+chinese; north-indian; biryani; continental,1
+chinese; mexican; italian; pizza,1
+street-food; sandwich; gujarati; south-indian,1
+street-food; sandwich; chinese; north-indian,1
+street-food; sandwich; chinese; italian,1
+street-food; sandwich; biryani; south-indian,1
+street-food; south-indian; maharashtrian,1
+street-food; south-indian; gujarati; north-indian,1
+street-food; south-indian; gujarati,1
+street-food; south-indian; chinese; sandwich,1
+street-food; sandwich; american; rolls,1
+tea; beverages; korean,1
+tea; beverages; japanese; korean,1
+street-food; sandwich; pizza; rolls,1
+street-food; sandwich; pizza; italian,1
+street-food; sandwich; momos,1
+tea; beverages; desserts,1
+tea; beverages; american; street-food,1
+tea; american; street-food,1
+tea; american; sandwich; beverages,1
+tea; american; sandwich,1
+['bengali'],1
+chinese; momos; pizza,1
+chinese; momos; north-indian,1
+chinese; momos; maharashtrian,1
+chinese; momos; italian; rolls,1
+chinese; momos; italian,1
+chinese; maharashtrian,1
+chinese; korean; asian,1
+chinese; japanese; momos; asian,1
+chinese; japanese; korean; thai,1
+chinese; italian; thai,1
+chinese; italian; street-food,1
+chinese; mughlai; italian; north-indian,1
+chinese; momos; thai,1
+chinese; momos; seafood,1
+chinese; momos; sandwich; street-food,1
+street-food; south-indian; north-indian; chinese,1
+tea; chinese,1
+tea; beverages; street-food; sandwich,1
+tea; beverages; south-indian; chinese,1
+tea; beverages; north-indian; sandwich,1
+tea; beverages; momos; pizza,1
+tea; chinese; sandwich,1
+tea; chinese; continental,1
+tea; gujarati; sandwich; street-food,1
+tea; gujarati; rajasthani,1
+tea; gujarati; north-indian; south-indian,1
+tea; pizza,1
+beverages; continental; gujarati; north-indian,1
+beverages; continental,1
+tea; sandwich; american; italian,1
+tea; beverages; indian,1
+tea; street-food; sandwich; american,1
+tea; street-food; pizza; american,1
+chinese; italian; coffee; japanese,1
+chinese; italian; american; sandwich,1
+chinese; indian,1
+chinese; healthy,1
+italian; chinese; pizza; north-indian,1
+italian; chinese; pizza,1
+italian; chinese; north-indian; mexican,1
+italian; chinese; north-indian; continental,1
+biryani; north-indian; mughlai; south-indian; kerala,1
+biryani; north-indian; mughlai; south-indian; hyderabadi,1
+indian; chinese; pizza,1
+indian; chinese; italian; mexican,1
+beverages; desserts; north-indian; chinese,1
+beverages; desserts; north-indian,1
+beverages; desserts; korean,1
+beverages; desserts; italian; pizza,1
+beverages; desserts; italian; mexican,1
+beverages; desserts; healthy; sandwich,1
+beverages; desserts; gujarati; street-food,1
+tea; chinese; street-food,1

@@ -1,0 +1,6 @@
+service,available_records,unavailable_records,unknown_records
+dine_in,1422,722,69710
+takeaway,2021,0,69833
+delivery,4557,0,67297
+delivery_only,715,0,71139
+kiosk,229,0,71625
